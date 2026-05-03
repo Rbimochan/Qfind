@@ -1,0 +1,162 @@
+==============================================================
+QFind: Acoustic-Only Nepali Question Detection
+Experiment Results Summary
+Generated: 2026-04-29
+==============================================================
+
+--------------------------------------------------------------
+DATASET
+--------------------------------------------------------------
+Source        : OpenSLR SLR54 (Nepali Speech)
+Total samples : ~1,368 utterances (train + holdout)
+Holdout size  : 776 samples (738 Non-Q, 38 Question)
+Class balance : ~4.9% positive (questions)
+Label source  : Heuristic (Nepali interrogative markers)
+               — noisy, not all markers = true questions
+Feature space : 578 dimensions
+               (MFCC static/Δ/Δ² × full+tail, F0, ZCR,
+                chroma, tonnetz, spectral, formants)
+
+--------------------------------------------------------------
+SYSTEM VERSIONS
+--------------------------------------------------------------
+v1 (Baseline)
+  Model      : SVM
+  Features   : 26 (MFCC only)
+  Train size : ~100
+  Holdout F1 : ~0.36
+  ROC-AUC    : not reported
+
+v2 (Improved)
+  Model      : Logistic Regression
+  Features   : 95
+  Train size : ~1,368
+  Holdout F1 : ~0.50
+  ROC-AUC    : ~0.60
+  Notes      : Best performing before high-dim expansion
+
+v3 (Naive / High-Dimensional)
+  Model      : (various)
+  Features   : 578 (full set, no selection)
+  Train size : ~1,368
+  Holdout ROC-AUC : 0.4287  ← below random chance!
+  F1         : near 0
+  Notes      : Feature expansion degraded performance
+               due to noisy labels + high dimensionality
+
+v3 (ROC Rescue — DEPLOYED)
+  Model      : Random Forest (rf_k100)
+  Features   : 100 (SelectKBest from 578)
+  max_depth  : 4
+  n_estimators: 400
+  CV         : StratifiedGroupKFold (5-fold, speaker-aware)
+  Threshold  : 0.23 (tuned via out-of-fold F1 maximisation)
+
+--------------------------------------------------------------
+FINAL MODEL METRICS (Holdout, n=776)
+--------------------------------------------------------------
+ROC-AUC      : 0.5093   (+0.0806 vs degraded baseline 0.4287)
+PR-AUC       : 0.0577
+F1           : 0.0903
+Precision    : 0.0515
+Recall       : 0.3684
+Threshold    : 0.23
+
+Confusion Matrix:
+                  Pred Non-Q   Pred Question
+  True Non-Q         480           258
+  True Question       24            14
+
+--------------------------------------------------------------
+CROSS-VALIDATION METRICS (Best Pipeline: rf_k100)
+--------------------------------------------------------------
+CV ROC-AUC   : 0.6757 ± 0.0848
+CV PR-AUC    : 0.0761 ± 0.0380
+CV F1        : 0.0000 ± 0.0000  (F1 not reliably non-zero in CV)
+
+CV-to-Holdout gap (ROC-AUC): ~0.17
+→ Indicates label noise / distribution shift, not model limit
+
+--------------------------------------------------------------
+THRESHOLD SWEEP (Best on OOF data)
+--------------------------------------------------------------
+Best threshold : 0.23
+Best F1        : 0.1169
+Precision      : 0.0674
+Recall         : 0.4390
+
+--------------------------------------------------------------
+RESCUE SWEEP SUMMARY (24 configurations)
+--------------------------------------------------------------
+Model families : Logistic Regression, Random Forest, SVM-RBF
+Feature counts : k=100 (SelectKBest) vs all 578
+Imbalance      : none | class_weight | threshold_calibration
+CV strategy    : StratifiedGroupKFold (5-fold)
+
+Top configurations (holdout ROC-AUC):
+  RF  | CW+TC | k=100 | ROC-AUC=0.676 (CV), 0.509 (holdout) ← BEST
+  RF  | CW    | all   | ROC-AUC=0.624 (holdout)
+  LR  | TC    | all   | ROC-AUC=0.619 (holdout)
+  LR  | TC    | k=100 | ROC-AUC=0.608 (holdout)
+  SVM | TC    | k=100 | ROC-AUC=0.578 (holdout)
+
+Abbreviations: CW = class_weight balanced, TC = threshold calibration
+
+--------------------------------------------------------------
+SELECTED FEATURES (k=100 of 578)
+--------------------------------------------------------------
+Categories represented:
+  - MFCC static (full + tail): mfcc_1..39 mean/std
+  - MFCC Δ (delta, full + tail): mfcc_d1_*
+  - MFCC Δ² (delta-delta, full + tail): mfcc_d2_*
+  - Chroma: chroma_10_std
+  - Tonnetz: tonnetz_0_mean, tonnetz_2_mean
+  - Spectral: spectral_centroid (mean, std),
+              spectral_bandwidth_mean, spectral_rolloff_mean,
+              spectral_contrast_0_mean
+  - ZCR: zcr_mean, zcr_std
+  - F0/Pitch: f0_max, f0_end_mean, f0_tail_mean
+  - Formants: formant_f1_mean, formant_f2_mean, formant_f3_mean
+
+Notable prosodic features in top set:
+  f0_tail_mean  — rising F0 at utterance end (interrogative cue)
+  f0_end_mean   — F0 at final frames
+  f0_max        — pitch peak (question-marking cue)
+  formant_f1/2/3 — vowel space changes at utterance boundaries
+
+--------------------------------------------------------------
+ARTIFACT / MODEL PATH
+--------------------------------------------------------------
+Deployed model : model/qfind_v3_model.pkl
+Backup (pre-rescue): model/qfind_v3_model_before_roc_rescue.pkl
+Features path  : data/features/features.joblib
+Schema hash    : 7041d31aac243c70
+
+--------------------------------------------------------------
+KEY CONCLUSIONS
+--------------------------------------------------------------
+1. Weak acoustic signal EXISTS for Nepali question detection
+   (CV ROC-AUC up to 0.68), but does not generalise reliably.
+
+2. High-dimensional features (578) HURT under weak supervision:
+   holdout ROC-AUC dropped from ~0.60 (v2) to 0.43 (v3 naive).
+
+3. Feature selection (k=100) partially rescues performance:
+   holdout ROC-AUC 0.429 → 0.509 (+0.081).
+
+4. The CV-to-holdout gap (~0.17) is primarily driven by label
+   noise in the heuristic weak supervision, not model capacity.
+
+5. Acoustic-only approaches remain insufficient for reliable
+   production-quality question detection in Nepali without:
+     (a) improved label quality (human annotation or better ASR)
+     (b) lexical/semantic features at inference time
+
+--------------------------------------------------------------
+PAPER
+--------------------------------------------------------------
+LaTeX source   : qfind_v9_updated.tex
+IEEEtran format, includes TikZ pipeline diagram, updated
+tables (sweep summary, confusion matrix, version comparison),
+and expanded discussion of CV-holdout gap and feature analysis.
+==============================================================

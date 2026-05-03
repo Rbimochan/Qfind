@@ -1,0 +1,45 @@
+{
+  "metadata_rows": 3780,
+  "label_counts": {
+    "0": 3615,
+    "1": 165
+  },
+  "annotator_agreement": {
+    "status": "skipped",
+    "reason": "No multiple annotator label columns found.",
+    "columns": []
+  },
+  "confidence_audit": {
+    "status": "skipped",
+    "reason": "No confidence score columns found.",
+    "columns": []
+  },
+  "listen_check_csv": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/reports/listen_check_samples.csv",
+  "stability": {
+    "status": "ok",
+    "feature_source": "data/features/features.joblib current cached train+test split",
+    "feature_coverage": {
+      "samples": 1976,
+      "positives": 79,
+      "negatives": 1897
+    },
+    "positive": {
+      "sample_count": 79,
+      "bootstrap_replicates": 100,
+      "centroid_var_mean": 42.497868002726825,
+      "centroid_var_median": 0.002732789105206265,
+      "centroid_l2_var": 12674.247160764835,
+      "scaled_centroid_var_mean": 3357.3315722154193
+    },
+    "negative": {
+      "sample_count": 1897,
+      "bootstrap_replicates": 100,
+      "centroid_var_mean": 1.8380861862357911,
+      "centroid_var_median": 0.00012179313164238314,
+      "centroid_l2_var": 606.9416903211498,
+      "scaled_centroid_var_mean": 3486.8494952892956
+    },
+    "label_noise_risk": false,
+    "interpretation": "Positive centroid dispersion is not higher after scaling by sample count."
+  }
+}

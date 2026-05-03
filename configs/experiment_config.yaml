@@ -1,0 +1,108 @@
+paths:
+  dataset_root: "10gbdata"
+  metadata_dir: "data/raw"
+  features_dir: "data/features"
+  cache_dir: "data/features/cache"
+  results_dir: "results"
+  plots_dir: "plots"
+  models_dir: "models"
+  deploy_dir: "model"
+
+audio:
+  sr: 16000
+  mono: true
+  min_duration_s: 0.25
+
+labels:
+  # If 10gbdata/questions and 10gbdata/nonquestions exist, those override transcript heuristic.
+  prefer_dir_labels: true
+  # Weak labeling markers (used if transcript does not end with ? variants)
+  question_markers:
+    - "?"
+    - "？"
+    - "؟"
+    - "के"
+    - "किन"
+    - "कहाँ"
+    - "कति"
+    - "कसरी"
+    - "कुन"
+    - "कहिले"
+
+split:
+  seed: 42
+  test_size: 0.20
+
+features:
+  mfcc_n: 40
+  n_fft: 2048
+  hop_length: 512
+  tail_window_s: 0.25
+  use_praat: true
+  pitch_floor: 65.0
+  pitch_ceiling: 500.0
+
+augmentation:
+  enabled: true
+  # Used only by the 'augmentation' imbalance strategy during CV/training.
+  n_aug_per_sample: 1
+  max_aug_samples: 2000
+  noise:
+    snr_db_min: 10.0
+    snr_db_max: 30.0
+  time_stretch:
+    rate_min: 0.90
+    rate_max: 1.10
+  pitch_shift:
+    steps_min: -1.0
+    steps_max: 1.0
+  gain:
+    gain_db_min: -3.0
+    gain_db_max: 3.0
+
+training:
+  cv_folds: 5
+  primary_metric: "f1"
+  models:
+    - "logreg"
+    - "rf"
+    - "svm_rbf"
+  # Add "xgb" and "lgbm" for boosted-tree sweeps once the pipeline is stable.
+  feature_select_k: [100, "all"]
+  imbalance_strategies:
+    - "none"
+    - "class_weight"
+    - "threshold_calibration"
+  # Add "smote", "borderline_smote", and "augmentation" if you need stronger imbalance handling.
+
+  # Keep grids small by default for sanity; expand once the pipeline is stable.
+  param_grids:
+    logreg:
+      C: [1.0, 2.0]
+      solver: ["liblinear"]
+      max_iter: [2000]
+    svm_rbf:
+      C: [1.0]
+      gamma: ["scale"]
+    rf:
+      n_estimators: [400]
+      max_depth: [null]
+      min_samples_split: [2]
+      seed: [42]
+    xgb:
+      n_estimators: [600]
+      max_depth: [4, 6]
+      learning_rate: [0.05]
+      subsample: [0.9]
+      colsample_bytree: [0.9]
+      reg_lambda: [1.0]
+      seed: [42]
+    lgbm:
+      n_estimators: [800]
+      num_leaves: [31, 63]
+      learning_rate: [0.05]
+      subsample: [0.9]
+      colsample_bytree: [0.9]
+      reg_lambda: [0.0]
+      seed: [42]
+

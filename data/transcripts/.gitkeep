@@ -1,0 +1,2 @@
+# Place transcript files here for weak labeling.
+# Supported formats: .tsv (file_id<TAB>text), .txt (one per audio), .json

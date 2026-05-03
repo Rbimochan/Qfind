@@ -1,0 +1,87 @@
+{
+  "status": "ok",
+  "transcript_source": "data/raw/metadata.csv:transcript",
+  "samples": 1976,
+  "positives": 79,
+  "comparisons": [
+    {
+      "name": "Text markers",
+      "samples": 1976,
+      "positives": 79,
+      "feature_count": 18,
+      "corr": {
+        "max_abs_r": 0.993216974130073,
+        "dims_abs_r_gt_0_08": 7,
+        "dims_abs_r_gt_0_15": 7
+      },
+      "metrics": {
+        "cv_pr_auc": 0.9682730683103028,
+        "cv_roc_auc": 0.9995062156769849,
+        "cv_f1": 0.9937106918238994,
+        "cv_precision": 0.9875,
+        "cv_recall": 1.0
+      }
+    },
+    {
+      "name": "Classical 578",
+      "samples": 1976,
+      "positives": 79,
+      "feature_count": 578,
+      "corr": {
+        "max_abs_r": 0.07315608408045549,
+        "dims_abs_r_gt_0_08": 0,
+        "dims_abs_r_gt_0_15": 0
+      },
+      "metrics": {
+        "cv_pr_auc": 0.04508835604460687,
+        "cv_roc_auc": 0.49585287896278607,
+        "cv_f1": 0.0728744939271255,
+        "cv_precision": 0.05357142857142857,
+        "cv_recall": 0.11392405063291139
+      }
+    }
+  ],
+  "top_text_coefficients": [
+    {
+      "feature": "has_question_word_substring",
+      "coefficient": 1.4049402270640505
+    },
+    {
+      "feature": "question_word_substring_count",
+      "coefficient": 1.3359456781261017
+    },
+    {
+      "feature": "contains_के",
+      "coefficient": 0.7383512835529189
+    },
+    {
+      "feature": "has_token_के",
+      "coefficient": 0.18157290025653003
+    },
+    {
+      "feature": "has_question_word_token",
+      "coefficient": -0.17275823323948444
+    },
+    {
+      "feature": "token_के_count",
+      "coefficient": 0.17119463676520597
+    },
+    {
+      "feature": "contains_हो",
+      "coefficient": 0.11621804739698915
+    },
+    {
+      "feature": "question_word_token_count",
+      "coefficient": -0.07131286369376359
+    },
+    {
+      "feature": "has_token_हो",
+      "coefficient": -0.04664850719783762
+    },
+    {
+      "feature": "token_हो_count",
+      "coefficient": -0.04664850719783762
+    }
+  ],
+  "text_signal": true
+}

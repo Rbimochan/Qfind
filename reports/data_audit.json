@@ -1,0 +1,39 @@
+{
+  "metadata_rows": 3780,
+  "metadata_label_counts": {
+    "0": 3615,
+    "1": 165
+  },
+  "metadata_question_rate": 0.04365079365079365,
+  "train_shape": [
+    1200,
+    578
+  ],
+  "test_shape": [
+    776,
+    578
+  ],
+  "feature_count": 578,
+  "nan_feature_count": 0,
+  "zero_variance_feature_count": 0,
+  "strong_corr_count": 0,
+  "max_abs_corr": 0.07315608408045549,
+  "top20_mi_fraction": 0.2066351278187197,
+  "speaker_overlap_count": 0,
+  "train_feature_rows": 1200,
+  "train_metadata_rows": 3004,
+  "train_aligned_id_count": 1200,
+  "train_missing_label_count": 0,
+  "train_orphaned_feature_count": 0,
+  "test_feature_rows": 776,
+  "test_metadata_rows": 776,
+  "test_aligned_id_count": 776,
+  "test_missing_label_count": 0,
+  "test_orphaned_feature_count": 0,
+  "stop_reasons": [
+    "Only 0 features have |point-biserial r| > 0.08, below the stop threshold of 10."
+  ],
+  "audit_pass": false,
+  "config_path": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/configs/experiment_config.yaml",
+  "features_path": "data/features/features.joblib"
+}

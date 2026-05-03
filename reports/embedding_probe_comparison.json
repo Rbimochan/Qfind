@@ -1,0 +1,52 @@
+{
+  "subset": {
+    "source": "data/features/features.joblib:X_train",
+    "samples": 500,
+    "positives": 17,
+    "max_samples": 500
+  },
+  "rows": [
+    {
+      "name": "Classical 578",
+      "status": "ok",
+      "note": "",
+      "samples": 500,
+      "positives": 17,
+      "feature_count": 578,
+      "corr": {
+        "max_abs_r": 0.17957562496507976,
+        "dims_abs_r_gt_0_08": 88,
+        "dims_abs_r_gt_0_15": 6
+      },
+      "metrics": {
+        "cv_pr_auc": 0.042379563609924,
+        "cv_roc_auc": 0.5509682133723055,
+        "cv_f1": 0.0,
+        "cv_precision": 0.0,
+        "cv_recall": 0.0
+      }
+    },
+    {
+      "name": "wav2vec2-base",
+      "status": "unavailable",
+      "note": "missing dependencies: torch, transformers",
+      "samples": 500,
+      "positives": 17
+    },
+    {
+      "name": "openl3",
+      "status": "unavailable",
+      "note": "missing dependencies: openl3",
+      "samples": 500,
+      "positives": 17
+    },
+    {
+      "name": "ECAPA-TDNN",
+      "status": "unavailable",
+      "note": "missing dependencies: torch, speechbrain",
+      "samples": 500,
+      "positives": 17
+    }
+  ],
+  "embedding_signal": false
+}

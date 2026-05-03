@@ -1,0 +1,222 @@
+[
+  {
+    "utt_id": "8caae1ed8f",
+    "speaker_id": "97b71",
+    "transcript": "कहिलेकाही मात्रै",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 7/data/8c/8caae1ed8f.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 7/data/8c/8caae1ed8f.flac"
+  },
+  {
+    "utt_id": "a8b8fde865",
+    "speaker_id": "8272f",
+    "transcript": "कुनै शाखामा",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 9/data/a8/a8b8fde865.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 9/data/a8/a8b8fde865.flac"
+  },
+  {
+    "utt_id": "8fad8b66e8",
+    "speaker_id": "5853c",
+    "transcript": "प्रशासनिक केन्द्र बनाइएको",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 7/data/8f/8fad8b66e8.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 7/data/8f/8fad8b66e8.flac"
+  },
+  {
+    "utt_id": "eff899e727",
+    "speaker_id": "c7f92",
+    "transcript": "आफ्नो राज्यकेन्द्र",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 14/data/ef/eff899e727.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 14/data/ef/eff899e727.flac"
+  },
+  {
+    "utt_id": "f0b17a32e1",
+    "speaker_id": "8389b",
+    "transcript": "जसमा के सुझाव",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 15/data/f0/f0b17a32e1.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 15/data/f0/f0b17a32e1.flac"
+  },
+  {
+    "utt_id": "75d825c5c2",
+    "speaker_id": "f5a31",
+    "transcript": "स्रोत एप्लिकेसन",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 6/data/75/75d825c5c2.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 6/data/75/75d825c5c2.flac"
+  },
+  {
+    "utt_id": "ee292740f3",
+    "speaker_id": "95358",
+    "transcript": "केलाङ माङलाङ कुस्रोक्पा",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 14/data/ee/ee292740f3.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 14/data/ee/ee292740f3.flac"
+  },
+  {
+    "utt_id": "6e555ecb90",
+    "speaker_id": "e205b",
+    "transcript": "नै छोडेर आइसकेछु",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 5/data/6e/6e555ecb90.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 5/data/6e/6e555ecb90.flac"
+  },
+  {
+    "utt_id": "4c67d6c83c",
+    "speaker_id": "005e1",
+    "transcript": "नेपाली जनता पार्टीको केन्द्रीय कार्यालय भक्तपुरको गट्ठाघरमा छ।",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 3/data/4c/4c67d6c83c.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 3/data/4c/4c67d6c83c.flac"
+  },
+  {
+    "utt_id": "85aa2ab5e5",
+    "speaker_id": "e7c22",
+    "transcript": "कार्य केवल",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 7/data/85/85aa2ab5e5.flac",
+    "label": 1,
+    "label_rule": "marker",
+    "resolved_audio_path": "10gbdata/asr_nepali 7/data/85/85aa2ab5e5.flac"
+  },
+  {
+    "utt_id": "e62a9bf6a7",
+    "speaker_id": "2d618",
+    "transcript": "न्युट्रनको कमीका कारण",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 14/data/e6/e62a9bf6a7.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 14/data/e6/e62a9bf6a7.flac"
+  },
+  {
+    "utt_id": "9ed3ac0ec8",
+    "speaker_id": "b4e60",
+    "transcript": "नेपालको सन् २००१ को जनगणना अनुसार दुर्गौलीको जनसङ्ख्या १३२९१ छ।",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 8/data/9e/9ed3ac0ec8.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 8/data/9e/9ed3ac0ec8.flac"
+  },
+  {
+    "utt_id": "5b259bbc1c",
+    "speaker_id": "a1143",
+    "transcript": "सन् १९७० का",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 4/data/5b/5b259bbc1c.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 4/data/5b/5b259bbc1c.flac"
+  },
+  {
+    "utt_id": "1864fab86e",
+    "speaker_id": "1654e",
+    "transcript": "वेला उन घर",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali/data/18/1864fab86e.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali/data/18/1864fab86e.flac"
+  },
+  {
+    "utt_id": "82c5e4692d",
+    "speaker_id": "7c0af",
+    "transcript": "सक्खरमा कमिला",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 7/data/82/82c5e4692d.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 7/data/82/82c5e4692d.flac"
+  },
+  {
+    "utt_id": "3791bc409a",
+    "speaker_id": "73b5e",
+    "transcript": "धार्मिक रहस्यवादको भावनाको",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 2/data/37/3791bc409a.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 2/data/37/3791bc409a.flac"
+  },
+  {
+    "utt_id": "cbe4636692",
+    "speaker_id": "c06a7",
+    "transcript": "लोकतन्त्र दिवस अभियानको",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 11/data/cb/cbe4636692.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 11/data/cb/cbe4636692.flac"
+  },
+  {
+    "utt_id": "ffcc05e3df",
+    "speaker_id": "99942",
+    "transcript": "पेमा लामासँग",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 15/data/ff/ffcc05e3df.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 15/data/ff/ffcc05e3df.flac"
+  },
+  {
+    "utt_id": "465772e34d",
+    "speaker_id": "0e35f",
+    "transcript": "आफ्नो समर्थन जाहेर",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 3/data/46/465772e34d.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 3/data/46/465772e34d.flac"
+  },
+  {
+    "utt_id": "b3fe9915d3",
+    "speaker_id": "12694",
+    "transcript": "अन्य परदेशीहरूलाई",
+    "source_corpus": "asr_nepali",
+    "corpus_root": "10gbdata/asr_nepali",
+    "audio_path": "10gbdata/asr_nepali 10/data/b3/b3fe9915d3.flac",
+    "label": 0,
+    "label_rule": "default",
+    "resolved_audio_path": "10gbdata/asr_nepali 10/data/b3/b3fe9915d3.flac"
+  }
+]

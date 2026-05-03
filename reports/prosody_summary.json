@@ -1,0 +1,38 @@
+{
+  "sample_count": 20,
+  "question_count": 10,
+  "nonquestion_count": 10,
+  "feature_matrix_shapes": {
+    "X_train": [
+      1200,
+      578
+    ],
+    "X_test": [
+      776,
+      578
+    ],
+    "feature_count": 578
+  },
+  "outputs": {
+    "samples": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/reports/inspection_samples.json",
+    "summary_csv": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/reports/prosody_summary.csv",
+    "stats_csv": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/reports/prosody_stats_test.csv",
+    "question_grid": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/reports/prosody_grid_questions.png",
+    "nonquestion_grid": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/reports/prosody_grid_nonquestions.png",
+    "individual_plot_dir": "/Users/bimochanrajkunwar/Desktop/qfind-nepali/reports/prosody_plots"
+  },
+  "strongest_stat": [
+    {
+      "statistic": "f0_tail500_slope",
+      "n_question": 8,
+      "n_nonquestion": 4,
+      "question_mean": 10.994003726715484,
+      "nonquestion_mean": -118.59531429137512,
+      "question_median": 14.510349990437795,
+      "nonquestion_median": -80.8407465113291,
+      "u_statistic": 29.0,
+      "p_value": 0.028282828282828285,
+      "rank_biserial_r": 0.8125
+    }
+  ]
+}

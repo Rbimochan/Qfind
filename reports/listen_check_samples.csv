@@ -1,0 +1,41 @@
+file_id,is_question,reason_for_label,audio_path,resolved_audio_path,speaker_id,transcript,label_rule
+8caae1ed8f,1,label_rule=marker; transcript_markers=कहिले,10gbdata/asr_nepali 7/data/8c/8caae1ed8f.flac,10gbdata/asr_nepali 7/data/8c/8caae1ed8f.flac,97b71,कहिलेकाही मात्रै,marker
+a8b8fde865,1,label_rule=marker; transcript_markers=कुन,10gbdata/asr_nepali 9/data/a8/a8b8fde865.flac,10gbdata/asr_nepali 9/data/a8/a8b8fde865.flac,8272f,कुनै शाखामा,marker
+8fad8b66e8,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 7/data/8f/8fad8b66e8.flac,10gbdata/asr_nepali 7/data/8f/8fad8b66e8.flac,5853c,प्रशासनिक केन्द्र बनाइएको,marker
+eff899e727,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 14/data/ef/eff899e727.flac,10gbdata/asr_nepali 14/data/ef/eff899e727.flac,c7f92,आफ्नो राज्यकेन्द्र,marker
+f0b17a32e1,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 15/data/f0/f0b17a32e1.flac,10gbdata/asr_nepali 15/data/f0/f0b17a32e1.flac,8389b,जसमा के सुझाव,marker
+75d825c5c2,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 6/data/75/75d825c5c2.flac,10gbdata/asr_nepali 6/data/75/75d825c5c2.flac,f5a31,स्रोत एप्लिकेसन,marker
+ee292740f3,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 14/data/ee/ee292740f3.flac,10gbdata/asr_nepali 14/data/ee/ee292740f3.flac,95358,केलाङ माङलाङ कुस्रोक्पा,marker
+6e555ecb90,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 5/data/6e/6e555ecb90.flac,10gbdata/asr_nepali 5/data/6e/6e555ecb90.flac,e205b,नै छोडेर आइसकेछु,marker
+4c67d6c83c,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 3/data/4c/4c67d6c83c.flac,10gbdata/asr_nepali 3/data/4c/4c67d6c83c.flac,005e1,नेपाली जनता पार्टीको केन्द्रीय कार्यालय भक्तपुरको गट्ठाघरमा छ।,marker
+85aa2ab5e5,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 7/data/85/85aa2ab5e5.flac,10gbdata/asr_nepali 7/data/85/85aa2ab5e5.flac,e7c22,कार्य केवल,marker
+57f8f323f5,1,label_rule=marker; transcript_markers=कुन,10gbdata/asr_nepali 4/data/57/57f8f323f5.flac,10gbdata/asr_nepali 4/data/57/57f8f323f5.flac,7f7ce,जिल्ला सम्बन्धी कुनै,marker
+820b3317f1,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 7/data/82/820b3317f1.flac,10gbdata/asr_nepali 7/data/82/820b3317f1.flac,6d3f9,नागकेशरीको लहरोलाई आफ्नो,marker
+a68375a85e,1,label_rule=marker; transcript_markers=कुन,10gbdata/asr_nepali 9/data/a6/a68375a85e.flac,10gbdata/asr_nepali 9/data/a6/a68375a85e.flac,93014,यसको साथमा कुनै,marker
+1ad2d3f260,1,label_rule=marker; transcript_markers=किन,10gbdata/asr_nepali/data/1a/1ad2d3f260.flac,10gbdata/asr_nepali/data/1a/1ad2d3f260.flac,e455a,जस्तो देख्न सकिन्छ,marker
+67766ca67e,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 5/data/67/67766ca67e.flac,10gbdata/asr_nepali 5/data/67/67766ca67e.flac,c09aa,केही भिआइपी उडानहरूलाई,marker
+ab7ce18634,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 9/data/ab/ab7ce18634.flac,10gbdata/asr_nepali 9/data/ab/ab7ce18634.flac,aeab9,फुकेको अवस्थामा,marker
+f7b5300d7f,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 15/data/f7/f7b5300d7f.flac,10gbdata/asr_nepali 15/data/f7/f7b5300d7f.flac,92003,सभ्यताको सुरुवात भैसकेको,marker
+b10720b6c0,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 10/data/b1/b10720b6c0.flac,10gbdata/asr_nepali 10/data/b1/b10720b6c0.flac,fd362,धकेलिएका छन्,marker
+d77197c742,1,label_rule=marker; transcript_markers=के,10gbdata/asr_nepali 13/data/d7/d77197c742.flac,10gbdata/asr_nepali 13/data/d7/d77197c742.flac,c536c,सकेर स्कुल,marker
+a846e33c7c,1,label_rule=marker; transcript_markers=कुन,10gbdata/asr_nepali 9/data/a8/a846e33c7c.flac,10gbdata/asr_nepali 9/data/a8/a846e33c7c.flac,90c1c,लौरो ढोकाको कुनातिर,marker
+e62a9bf6a7,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 14/data/e6/e62a9bf6a7.flac,10gbdata/asr_nepali 14/data/e6/e62a9bf6a7.flac,2d618,न्युट्रनको कमीका कारण,default
+9ed3ac0ec8,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 8/data/9e/9ed3ac0ec8.flac,10gbdata/asr_nepali 8/data/9e/9ed3ac0ec8.flac,b4e60,नेपालको सन् २००१ को जनगणना अनुसार दुर्गौलीको जनसङ्ख्या १३२९१ छ।,default
+5b259bbc1c,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 4/data/5b/5b259bbc1c.flac,10gbdata/asr_nepali 4/data/5b/5b259bbc1c.flac,a1143,सन् १९७० का,default
+1864fab86e,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali/data/18/1864fab86e.flac,10gbdata/asr_nepali/data/18/1864fab86e.flac,1654e,वेला उन घर,default
+82c5e4692d,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 7/data/82/82c5e4692d.flac,10gbdata/asr_nepali 7/data/82/82c5e4692d.flac,7c0af,सक्खरमा कमिला,default
+3791bc409a,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 2/data/37/3791bc409a.flac,10gbdata/asr_nepali 2/data/37/3791bc409a.flac,73b5e,धार्मिक रहस्यवादको भावनाको,default
+cbe4636692,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 11/data/cb/cbe4636692.flac,10gbdata/asr_nepali 11/data/cb/cbe4636692.flac,c06a7,लोकतन्त्र दिवस अभियानको,default
+ffcc05e3df,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 15/data/ff/ffcc05e3df.flac,10gbdata/asr_nepali 15/data/ff/ffcc05e3df.flac,99942,पेमा लामासँग,default
+465772e34d,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 3/data/46/465772e34d.flac,10gbdata/asr_nepali 3/data/46/465772e34d.flac,0e35f,आफ्नो समर्थन जाहेर,default
+b3fe9915d3,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 10/data/b3/b3fe9915d3.flac,10gbdata/asr_nepali 10/data/b3/b3fe9915d3.flac,12694,अन्य परदेशीहरूलाई,default
+1fcd82941e,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali/data/1f/1fcd82941e.flac,10gbdata/asr_nepali/data/1f/1fcd82941e.flac,67933,चाख्छन् आक्रमणकारीहरूले,default
+1f843b2a3d,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali/data/1f/1f843b2a3d.flac,10gbdata/asr_nepali/data/1f/1f843b2a3d.flac,1b29c,पतरिया कपिलवस्तु जिल्लामा,default
+f1bf8876d9,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 15/data/f1/f1bf8876d9.flac,10gbdata/asr_nepali 15/data/f1/f1bf8876d9.flac,4cefa,लसीका ग्रन्थि महामारी,default
+87fed1ab54,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 7/data/87/87fed1ab54.flac,10gbdata/asr_nepali 7/data/87/87fed1ab54.flac,efa9c,ईसाई धर्म र यहुदी,default
+b5ea26a709,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 10/data/b5/b5ea26a709.flac,10gbdata/asr_nepali 10/data/b5/b5ea26a709.flac,839e7,काखमा रहेको छ,default
+5ccb6115fd,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 4/data/5c/5ccb6115fd.flac,10gbdata/asr_nepali 4/data/5c/5ccb6115fd.flac,29944,सनभाइजर हेड ल्याम्प,default
+d75482a2d4,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 13/data/d7/d75482a2d4.flac,10gbdata/asr_nepali 13/data/d7/d75482a2d4.flac,bdfe3,अकस्मात् उनका बारेमा नकारात्मक कुरा सुनिन थाले।,default
+d30bb5cc63,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 13/data/d3/d30bb5cc63.flac,10gbdata/asr_nepali 13/data/d3/d30bb5cc63.flac,f4b4a,पनि नरहने भनेर,default
+ae14691bfc,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 9/data/ae/ae14691bfc.flac,10gbdata/asr_nepali 9/data/ae/ae14691bfc.flac,1654e,खनालले २०३७ सालदेखि,default
+836bdbf96e,0,label_rule=default; transcript_markers=none,10gbdata/asr_nepali 7/data/83/836bdbf96e.flac,10gbdata/asr_nepali 7/data/83/836bdbf96e.flac,62ba7,विरुद्धमा हुनुन्छ भने,default

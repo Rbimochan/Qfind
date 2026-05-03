@@ -1,0 +1,777 @@
+utt_id,speaker_id,transcript,source_corpus,corpus_root,audio_path,label,label_rule
+0401b421bd,84446,ढिलाइ गरियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/04/0401b421bd.flac,0,default
+a3f1f89f32,2771e,केरलामा आधुनिक विज्ञानका विकासमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a3/a3f1f89f32.flac,1,marker
+a88db7a9cf,4c228,र जरामा कीटनाशक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a8/a88db7a9cf.flac,0,default
+c04aead055,5f67a,धेरै कुराहरूको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c0/c04aead055.flac,0,default
+0974e87af8,b0f78,उदय भएपछि भारत,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/09/0974e87af8.flac,0,default
+928af24fc9,01173,होस् भन्ने हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/92/928af24fc9.flac,0,default
+011bb55e25,c4565,स्तरमा पुग्यो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/01/011bb55e25.flac,0,default
+79f6ed733d,ee687,सम्बन्ध छैन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/79/79f6ed733d.flac,0,default
+c7758bdb83,6c1a9,प्रथम राणा प्रधानमन्त्री,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c7/c7758bdb83.flac,0,default
+d56ee07039,2526c,थलोलाई नेपाली भाषामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d5/d56ee07039.flac,0,default
+eaa4002e5b,297d5,परिवारको हित र कल्याणको लागि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ea/eaa4002e5b.flac,0,default
+079c460691,2ddbf,यो आगरा मण्डलको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/07/079c460691.flac,0,default
+76f9220e64,b77af,नै यसको निर्देशन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/76/76f9220e64.flac,0,default
+6606f376e7,bc051,भौतिक पिण्ड छैन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/66/6606f376e7.flac,0,default
+54e5703d2a,fc62e,बडो वेगसँग युद्धभूमिमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/54/54e5703d2a.flac,0,default
+db7d9b34a7,839e7,स्कुलमा २ वर्ष,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/db/db7d9b34a7.flac,0,default
+be46c66b6c,551a5,गाविस भवन पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/be/be46c66b6c.flac,0,default
+650c7c2f3a,fc62e,न पुरुष हुन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/65/650c7c2f3a.flac,0,default
+4ab8c63e1f,68081,सुरुवात पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4a/4ab8c63e1f.flac,0,default
+ecedea968f,41b2c,लोहोरो र सन्तोष,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ec/ecedea968f.flac,0,default
+eff491fc0a,0a094,शासनकालमा हथुवा राज्यको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ef/eff491fc0a.flac,0,default
+c24fb90250,004e5,भन्दा बढी समय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c24fb90250.flac,0,default
+5fb2650de0,41b2c,अन्तर्राष्ट्रिय आवागमन परिव्रजन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5f/5fb2650de0.flac,0,default
+a8325a9f56,f4b4a,व्याख्या मान सक्दछन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a8/a8325a9f56.flac,0,default
+3c2cfcf407,07179,भावना जागृत भयो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3c/3c2cfcf407.flac,0,default
+8ebe1e766b,f8188,४० दिन पछि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8e/8ebe1e766b.flac,0,default
+dc46a4c8f0,abc37,भवनहरूमा तलैपिच्छे पाली,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/dc/dc46a4c8f0.flac,0,default
+9a3e029470,69801,लागि रूखको हाँगामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9a/9a3e029470.flac,0,default
+91bbc409e8,2ee53,नगरको प्राचीन गरिमालाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/91/91bbc409e8.flac,0,default
+a0a643534c,e82ed,प्रमुख व्यक्ति नियुक्त गरे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a0/a0a643534c.flac,0,default
+6d1f05b49e,a2a69,कवितासङ्ग्रह हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6d/6d1f05b49e.flac,0,default
+ab381ff84e,63255,किलोमिटर अप्टिकल फाइबर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ab/ab381ff84e.flac,0,default
+93656e8c78,39e3b,अर्को कुरा यो छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/93/93656e8c78.flac,0,default
+a6b4e930b0,aacd5,एक धेरै शक्तिशाली,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a6b4e930b0.flac,0,default
+89c7ee6fc4,39e3b,प्रयोग गर्न सक्नुहुनेछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/89/89c7ee6fc4.flac,0,default
+614675aa23,d0756,त्यसै गरी भरतपुर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/61/614675aa23.flac,0,default
+76aa7c449e,76dab,आफ्नो पाँच वर्षको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/76/76aa7c449e.flac,0,default
+af21cb959b,95a0e,वजन टाढा राख्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/af/af21cb959b.flac,0,default
+aaf06dae80,43655,गरेर ल्याउने साहसिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/aa/aaf06dae80.flac,0,default
+95e870f091,4b59a,अवस्था निर्मल पोखरीलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/95/95e870f091.flac,0,default
+f2ddfde130,4b59a,पद्धतिहरूका क्युबी वर्गीकरणमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f2/f2ddfde130.flac,0,default
+b2bfba4192,cb74d,भविष्य विधि नामक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b2/b2bfba4192.flac,0,default
+ae1704b94a,01173,बाबुको कारणले पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ae/ae1704b94a.flac,0,default
+5c4eed2ecb,237a3,१ मिटर अग्लो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5c/5c4eed2ecb.flac,0,default
+09386732b9,c4565,भिन्न प्रकृतिका मतदाता,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/09/09386732b9.flac,0,default
+6cb4e2a6be,551a5,निक्की नोभा अमेरिकन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6c/6cb4e2a6be.flac,0,default
+37a6da74f9,d31e9,रोग निको भएर जान्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/37/37a6da74f9.flac,0,default
+cefb6d6249,01173,दिमाग भएका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ce/cefb6d6249.flac,0,default
+60e6e8a82e,47075,त्यसपछि सबै पाठकहरूको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/60/60e6e8a82e.flac,0,default
+c0ac07740e,fea0e,पनि आराधना,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c0/c0ac07740e.flac,0,default
+07c2d6a89a,12694,दैलेख जिल्ला शीर्षक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/07/07c2d6a89a.flac,0,default
+4eda0dadb7,43b70,जुम्ला राजमार्ग २३२,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4e/4eda0dadb7.flac,0,default
+cc240b141e,06372,पाणिनि क्याम्पस स्थापना,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cc/cc240b141e.flac,0,default
+3150bb8588,75215,हो भन्नु जस्तै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/31/3150bb8588.flac,0,default
+c2e34a594b,9a075,त्रैमासिक रूपमा हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c2e34a594b.flac,0,default
+6337b36588,f4b4a,स्वतन्त्र बने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/63/6337b36588.flac,0,default
+88c58f7232,63255,प्राप्त गर्दछ र उक्त,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/88/88c58f7232.flac,0,default
+33f2632e27,2483a,सन्जा उत्सव मनाइन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/33/33f2632e27.flac,0,default
+8d15670d24,a5514,टेम्पलेटमा परिवर्तन गर्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8d/8d15670d24.flac,0,default
+4f00fd74f0,34766,जापान पछिल्लो केही,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4f/4f00fd74f0.flac,1,marker
+904565278a,07a6a,शान्तिमा जोड दिन्थे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/90/904565278a.flac,0,default
+03faa0a5df,07a6a,आन्दोलनपछि पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/03/03faa0a5df.flac,0,default
+c1f2aa5161,14abf,देवीचन्द्रले पढाए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c1/c1f2aa5161.flac,0,default
+dee80bbc3c,6c16b,यो व्यापक रूपले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/de/dee80bbc3c.flac,0,default
+3076196970,e82ed,महसुस गर्न सक्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/30/3076196970.flac,0,default
+c1e5e79323,c4565,तिमीलाई फकाउन खोज्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c1/c1e5e79323.flac,0,default
+f0ecca3dfc,237a3,भन्नाले उखु र कुचा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f0/f0ecca3dfc.flac,0,default
+0ccb35e85d,839e7,समुदायबाट भएको मानिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0c/0ccb35e85d.flac,0,default
+a674f28c45,11542,लागि काटिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a674f28c45.flac,0,default
+39c743117b,95a0e,फोटो सङ्कलन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/39/39c743117b.flac,0,default
+cf2fb1b88e,07179,जालपा खोटाङ जिल्लामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cf/cf2fb1b88e.flac,0,default
+65d2821b7b,a1c52,यो विमानस्थल १९५८,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/65/65d2821b7b.flac,0,default
+b39b529407,12694,कालक्रममा त्यो एक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b3/b39b529407.flac,0,default
+fc49464958,ee687,२०५८ सालमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fc/fc49464958.flac,0,default
+b9d348b6d3,aacd5,काठमाडौँसम्म आउने गरेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b9/b9d348b6d3.flac,0,default
+fa18b669e3,39e3b,कम्पनी रजिष्ट्रारको कार्यालय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fa/fa18b669e3.flac,0,default
+9d563eab3d,23888,त्यही दिन हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9d563eab3d.flac,0,default
+54e0065cc5,8570d,जसलाई विज्ञान इतिहासमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/54/54e0065cc5.flac,0,default
+4967a9d7ac,4b59a,अङ्ग्रेजी शब्दले पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/49/4967a9d7ac.flac,0,default
+0f9dfcc898,ceb25,सुहार्तो नै प्रथम व्यक्ति थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0f/0f9dfcc898.flac,0,default
+aef3aacd90,f8188,संरचनामा केही सुधार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ae/aef3aacd90.flac,1,marker
+e4ae29349b,ceb25,बलमा टेलरले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e4/e4ae29349b.flac,0,default
+f3de67b15c,8570d,अ‌ग्रेजी विषयमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f3/f3de67b15c.flac,0,default
+ac79d6bee8,8570d,वीरेन्द्र कलेज,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ac/ac79d6bee8.flac,0,default
+03310d1de4,2771e,गोल्फर बने र एनसीएए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/03/03310d1de4.flac,0,default
+0fbe6a30d8,a3cce,हिमवत्खण्डमा यो गोकर्ण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0f/0fbe6a30d8.flac,0,default
+ca8a5545ff,a2a69,तथ्य छन् भने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ca/ca8a5545ff.flac,0,default
+19295f7602,0bd28,१९४३ मे ११,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/19/19295f7602.flac,0,default
+fdddf426c0,27e93,गर्नाका साथै आफ्नो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fd/fdddf426c0.flac,0,default
+320fc94d82,e455a,ती दुई छोरीहरु,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/32/320fc94d82.flac,0,default
+9a291fe7e3,68081,रुचाउनु हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9a/9a291fe7e3.flac,0,default
+db6bd0b722,6c1a9,जिल्ला हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/db/db6bd0b722.flac,0,default
+16a1118a5d,11542,वर्तमानमा यस स्थलमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/16/16a1118a5d.flac,0,default
+69fa4589f0,1df77,राष्ट्रिय चिकित्सा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/69/69fa4589f0.flac,0,default
+8f21bfafaf,47075,नोभेम्बर २०१०,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8f/8f21bfafaf.flac,0,default
+40f6991fcf,79c24,अधिकांश अस्ट्रेलियाली,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/40/40f6991fcf.flac,0,default
+bcd26d643c,ceb25,कर्म अर्पण गरे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bc/bcd26d643c.flac,0,default
+a65762e016,57282,गणना हुनेछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a65762e016.flac,0,default
+76ce8cca9e,1df77,जातिहरूको बसोबास छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/76/76ce8cca9e.flac,0,default
+f15d43e552,004e5,चाहेको सन्तान जन्माउन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f15d43e552.flac,0,default
+3bc3bcf0f3,3240f,आवश्यक काम गर्दछन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3b/3bc3bcf0f3.flac,0,default
+6d7e00d431,d8b68,क्षेत्रीय संस्करणहरू,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6d/6d7e00d431.flac,0,default
+ec6970cb98,3240f,चुनियो जो उनीहरूमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ec/ec6970cb98.flac,0,default
+6cdab1e519,29c22,पब्लिर्सस एण्ड डिस्ट्रिब्युटर्स,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6c/6cdab1e519.flac,0,default
+aa31049ce6,9a075,पैसा गौतमका उपन्यासको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/aa/aa31049ce6.flac,0,default
+3314b8d10a,d31e9,घोषित गरियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/33/3314b8d10a.flac,0,default
+58da1bd9e3,fb429,यो हेर हिन्दूको हिन्दूपना,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/58/58da1bd9e3.flac,0,default
+e2a6ba33f4,2ee53,वैशाख १ गतेदेखि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e2/e2a6ba33f4.flac,0,default
+0949c734d6,0a094,हुन्छ त्यो विचार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/09/0949c734d6.flac,0,default
+990fe25d9c,11542,प्रमुख प्रतियोगितामा एउटा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/99/990fe25d9c.flac,0,default
+33d9b3a756,43b70,पर्वको अवसरमा माघी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/33/33d9b3a756.flac,0,default
+5e6218cb24,fea0e,यस सुदूरपूर्वमा पश्चिमी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5e/5e6218cb24.flac,0,default
+755a86ac4b,fb429,नियन्त्रण गर्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/75/755a86ac4b.flac,0,default
+fc37dc26e6,c4565,तिथिमा भएको थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fc/fc37dc26e6.flac,0,default
+007afadd19,bc051,जीवन्त रहन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/00/007afadd19.flac,0,default
+43e7f05e8f,75215,सोचलाई चटक्कै त्यागेर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/43/43e7f05e8f.flac,0,default
+6664d99013,4170b,सेना तयार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/66/6664d99013.flac,0,default
+eb6628197d,43655,औषत २७१७५ मिलिमिटर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/eb/eb6628197d.flac,0,default
+f8cf183dcf,f8188,महत्त्वपूर्ण मानेन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f8/f8cf183dcf.flac,0,default
+14e3c00d4b,cb74d,पुस्तकालय बनाए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/14/14e3c00d4b.flac,0,default
+85d00a8bdb,76dab,सक्छन् तिनको विकासलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/85/85d00a8bdb.flac,0,default
+bb53ecadac,581da,कवहीगोठ नेपालको मध्यमाञ्चल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb53ecadac.flac,0,default
+0f55f691ba,c4565,आयामेली अभियानका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0f/0f55f691ba.flac,0,default
+51448872e7,55c0f,मुख्य खोलाहरू हुन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/51/51448872e7.flac,0,default
+a48e739294,bc051,पार्ने व्यक्ति,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a4/a48e739294.flac,0,default
+ef77ca25fc,6c16b,तकसेरा गाविसको थोरै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ef/ef77ca25fc.flac,0,default
+c23727bbd5,c4565,मन्दिरमा राख्नुपर्छ अनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c23727bbd5.flac,0,default
+3daeb50c87,abc37,अगाडि निक्लेका थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3d/3daeb50c87.flac,0,default
+85a80857f3,541e4,निराश भए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/85/85a80857f3.flac,0,default
+588762f746,75215,सक्छ तसर्थ इमेल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/58/588762f746.flac,0,default
+0b8eb16c50,e82ed,ढुसी फन्जाइ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0b/0b8eb16c50.flac,0,default
+6f4d78f957,b4e60,निकै छोटो हुन पुग्यो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6f/6f4d78f957.flac,0,default
+06bb22ec62,f07db,प्रसिद्ध दरवार क्षेत्रमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/06/06bb22ec62.flac,0,default
+7c041844d7,39e3b,योजन अर्थात ४०,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7c/7c041844d7.flac,0,default
+f3943ccbd8,76dab,रुचि राख्दथे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f3/f3943ccbd8.flac,0,default
+4992d1ba35,b4e60,आफूलाई समाजमा स्थापित,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/49/4992d1ba35.flac,0,default
+96d5ab7b28,fc62e,यस प्रतियोगितामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/96/96d5ab7b28.flac,0,default
+c2da4f529a,4170b,नेपालमा नारी हिंसा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c2da4f529a.flac,0,default
+5a714760df,25ff3,केही जानकारी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5a714760df.flac,1,marker
+7c0b754785,4c228,गर्न सकन्थ्यो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7c/7c0b754785.flac,0,default
+83614b4451,297d5,सक्नु हुन्छ र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/83/83614b4451.flac,0,default
+b57e5cae25,a3cce,यदि सम्भव छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b5/b57e5cae25.flac,0,default
+81f85fcbda,a2a69,मेरो परिचय नेपाली,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/81/81f85fcbda.flac,0,default
+1ae691272c,14abf,गरिबक्सेको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1a/1ae691272c.flac,0,default
+f63d499481,11542,जुनसुकै प्रयोगकर्ताले यसलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f6/f63d499481.flac,0,default
+f1550b47cc,a2a69,मजुमदारको मृत्यु भएपछि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f1550b47cc.flac,0,default
+67766ca67e,c09aa,केही भिआइपी उडानहरूलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/67/67766ca67e.flac,1,marker
+758eaaeaf6,4b59a,मुकाबलहरूमा लगे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/75/758eaaeaf6.flac,0,default
+e9d419def7,abc37,जाकिया जाकी अफगानस्तानकी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e9/e9d419def7.flac,0,default
+b97f66a571,57282,क्यानबरामा नयाँ संसद,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b9/b97f66a571.flac,0,default
+5673625e03,2771e,भूभागलाई तराई प्रदेश भनिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/56/5673625e03.flac,0,default
+a616c3804c,e455a,यस पृष्ठमा हिन्दी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a616c3804c.flac,0,default
+e557f528f5,07179,यसको कारण थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e5/e557f528f5.flac,0,default
+e5e1339b35,76dab,बाँडेको यस नदीको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e5/e5e1339b35.flac,0,default
+f8c797d5f6,8570d,खटाइएको थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f8/f8c797d5f6.flac,0,default
+3bd99ab061,4b59a,स्वतन्त्रताको प्रस्ताव सुनाए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3b/3bd99ab061.flac,0,default
+64ebc435df,2483a,पेलेले दुई गोल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/64/64ebc435df.flac,0,default
+ad24e1169a,df933,उल्लेख गरेका थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ad/ad24e1169a.flac,0,default
+5f2131fa8e,55c0f,ती तोरणहरूको केन्द्रमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5f/5f2131fa8e.flac,1,marker
+bb167e842e,84446,आकृतिको हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb167e842e.flac,0,default
+9d890391e9,4b140,पहाडहरू देख्न सकिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9d890391e9.flac,1,marker
+890d51eefd,8f426,जनतन्त्र हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/89/890d51eefd.flac,0,default
+f8862c49f4,a1c52,मैले कतै अल्झेर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f8/f8862c49f4.flac,0,default
+ef999b2b52,5935d,षड्यन्त्र आक्रमण र हत्याका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ef/ef999b2b52.flac,0,default
+cf0bea36e4,9fab8,योगदान गर्नको लागि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cf/cf0bea36e4.flac,0,default
+0341df1727,f07db,रिहा गर्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/03/0341df1727.flac,0,default
+143b98579d,5f67a,यत्रो धेरै योगदान,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/14/143b98579d.flac,0,default
+64179536a5,a3cce,जुलाईमा १५ औं,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/64/64179536a5.flac,0,default
+f1b8011a85,c4565,ढोल मृदङ्गका छाँटको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f1b8011a85.flac,0,default
+9ed3f28217,d31e9,रहेको त्यस ठाउँमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9e/9ed3f28217.flac,0,default
+5e16580a82,75215,उनको निधन भयो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5e/5e16580a82.flac,0,default
+1303c88218,9fab8,खेलाडीले त्यसपटक पाउने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/13/1303c88218.flac,0,default
+4bc2b1ce02,e72b0,भूभाग रहेको पाइन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4b/4bc2b1ce02.flac,0,default
+e441c6f82e,d0756,नयाँ केन्द्रीय दक्षिणपन्थी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e4/e441c6f82e.flac,1,marker
+1479c6956f,76dab,बोथाले राजिनामा दिएपछि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/14/1479c6956f.flac,0,default
+84961fb968,bc051,ठाकुरज्यू दह,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/84/84961fb968.flac,0,default
+a62d7c6103,ceb25,सम्झिए र उनको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a62d7c6103.flac,0,default
+df7837ef05,f4b4a,पुगेका उनी विदेशमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/df/df7837ef05.flac,0,default
+f1ecfecb10,9a075,विशाखापट्नममा अवस्थित,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f1ecfecb10.flac,0,default
+0eb3b96f00,8f426,छिन्नमस्ता शब्दले निम्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0e/0eb3b96f00.flac,0,default
+83c8291986,07179,कङ्कर्ड क्यालिफोर्नियामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/83/83c8291986.flac,0,default
+bab8b9e6f8,df933,पञ्चावती,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/ba/bab8b9e6f8.flac,0,default
+9184e2989f,c4565,एक थोपा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/91/9184e2989f.flac,0,default
+5931c40510,8f426,अल्प लघु गरिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/59/5931c40510.flac,0,default
+366824d8cc,01173,गेराल्ड फर्ड,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/36/366824d8cc.flac,0,default
+e91dbde751,2ddbf,उनी केही समय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e9/e91dbde751.flac,1,marker
+99362f9f8a,237a3,धेरै ठाउँमा धर्ना दिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/99/99362f9f8a.flac,0,default
+5a25cfd3cd,fea0e,उपाधिसँगै ५० हजार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5a25cfd3cd.flac,0,default
+93d91911a1,f8188,उनका त्यसपछिका सबै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/93/93d91911a1.flac,0,default
+367778d9c3,b4e60,मोरान्ट १९८० तथा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/36/367778d9c3.flac,0,default
+15b3e4a693,39e3b,किमको निधनमा समवेदना,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/15/15b3e4a693.flac,0,default
+0c03195de0,39e3b,मजदुरका रूपमा राख्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0c/0c03195de0.flac,0,default
+d31afc7c4f,d31e9,बिना रोकटोक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d3/d31afc7c4f.flac,0,default
+dfb511ee2a,885af,सिफारिस गरेको र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/df/dfb511ee2a.flac,0,default
+fe101016ac,a3cce,यो पत्रिकाको सम्पादन कार्य पुष्प पिंडालीद्वारा भएको छ।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fe/fe101016ac.flac,0,default
+31db8432eb,47075,बीउ छनौट गरी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/31/31db8432eb.flac,0,default
+871779d5da,2846f,दिन चाहनुहुन्छ भने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/87/871779d5da.flac,0,default
+e57e868c56,76dab,स्काइनेट अड्डाको विरुद्ध,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e5/e57e868c56.flac,0,default
+7d4f9f7d76,4b140,यसको आर्थिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7d/7d4f9f7d76.flac,0,default
+5880c5e4ed,e82ed,कहिलेकाहीँ आइसक्रिम चकलेट,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/58/5880c5e4ed.flac,1,marker
+b6faf9fc8d,2846f,तपाईँ पनि अन्य,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b6/b6faf9fc8d.flac,0,default
+778d304fd3,43655,४५ जना अनाथहरू,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/77/778d304fd3.flac,0,default
+8e3a63518d,b0f78,पराशर नेपाल भारत,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8e/8e3a63518d.flac,0,default
+d218db47d0,57282,हल अङ्कित रेखाहरू,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d2/d218db47d0.flac,0,default
+b402b8e3d4,581da,यसलाई इलेक्ट्रिक रे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b4/b402b8e3d4.flac,0,default
+a61b532130,02e53,बसिरहने एक प्रकारका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a61b532130.flac,0,default
+e51aab8651,01173,विज्ञहरू उपलब्ध थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e5/e51aab8651.flac,0,default
+83b58929f5,9a075,अन्तरिक्षमा स्थित एक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/83/83b58929f5.flac,0,default
+c50fd3718b,bc051,नेपाली भाषासेवी हुन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c5/c50fd3718b.flac,0,default
+6633ba5237,d0756,शीर्षकमा २३ अगस्त,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/66/6633ba5237.flac,0,default
+f4ed6b6584,75215,दालको रूपमा खाइने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f4/f4ed6b6584.flac,0,default
+047dd53f6e,07a6a,धर्मशाला तथा मठ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/04/047dd53f6e.flac,0,default
+c961ea7a6a,01173,१९४२ मा उनले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c9/c961ea7a6a.flac,0,default
+0b7a3039e0,297d5,पुमा राई पनि हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0b/0b7a3039e0.flac,0,default
+66fef0857e,55c0f,विभागको ध्यान यतातिर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/66/66fef0857e.flac,0,default
+75df23ecd2,25ff3,ठमेल शब्द नेवारी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/75/75df23ecd2.flac,0,default
+f486936768,e455a,डेइजी मारिया जन्म,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f4/f486936768.flac,0,default
+426c2599ae,63255,मासिक अवधिमा हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/42/426c2599ae.flac,0,default
+0dec5b0cf2,02e53,आङसान सुकी का रूपमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0d/0dec5b0cf2.flac,0,default
+6e51606f6a,f9558,कवीरपन्थीहरू कवीरका कुनै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6e/6e51606f6a.flac,1,marker
+b3d5433dc7,02e53,शर्मा आफ्नो एकमात्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b3/b3d5433dc7.flac,0,default
+762ae9e19f,79c24,पिनिएको पिठोलाई सक्खर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/76/762ae9e19f.flac,0,default
+182e45cde0,9a075,स्पस्ट व्याख्या छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/18/182e45cde0.flac,0,default
+ecd758426f,8f426,अध्यक्ष सुन्दर थापा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ec/ecd758426f.flac,0,default
+d5f22d1093,43b70,पछि ब्रान्डका सामान,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d5/d5f22d1093.flac,0,default
+8a36f746b6,76dab,उनका अर्को उपन्यास,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8a/8a36f746b6.flac,0,default
+b4e8b5d0f5,f07db,मौका दिइनेछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b4/b4e8b5d0f5.flac,0,default
+dfdaccc24a,39e3b,पाठकहरूले एकदमै राम्रो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/df/dfdaccc24a.flac,0,default
+76b7448291,07a6a,चारैतर्फ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/76/76b7448291.flac,0,default
+f3f44702a1,fd362,काभ्रा नेपालको मध्यपश्चिमाञ्चल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f3/f3f44702a1.flac,0,default
+8929acc49f,29c22,संकल्पउपरान्त षोडशोपचार विधि सहित श्री विष्णुको पूजा गर्नुपर्छ।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/89/8929acc49f.flac,0,default
+f9499ffe49,a5514,कर्म छँदै छैन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f9/f9499ffe49.flac,0,default
+d132634657,839e7,तलेजु मन्दिर जगन्नाथ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d1/d132634657.flac,0,default
+4dd90c581c,4b59a,नेपालमा एक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4d/4dd90c581c.flac,0,default
+5491398cdf,b4e60,लिग डिभिजन टु,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/54/5491398cdf.flac,0,default
+c222bdb72d,b4e60,तथा भारतीय दर्शन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c222bdb72d.flac,0,default
+56a7c865cf,9fab8,जानेवाला सार्थ व्यापारीहरूको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/56/56a7c865cf.flac,0,default
+f40ed7e2a8,43655,किमि र भुटान,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f4/f40ed7e2a8.flac,0,default
+594b9c029f,4c228,निजी क्याम्पस हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/59/594b9c029f.flac,0,default
+b316be8b5e,276bb,हरियो हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b3/b316be8b5e.flac,0,default
+9c3099284d,12694,ती राधास्वामी मतका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9c/9c3099284d.flac,0,default
+75338bc5b3,f8188,मिलाएर उनको काढा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/75/75338bc5b3.flac,0,default
+a878affcbe,ee687,ल्याइएको व्यहोरा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a8/a878affcbe.flac,0,default
+48765fb54f,581da,डाकिनीका विषयमा इङ्ल्यान्ड,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/48/48765fb54f.flac,1,marker
+988af54e57,2ee53,पर्वत राजाको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/98/988af54e57.flac,0,default
+c258fafbe3,1a81b,प्लान बनेका छन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c258fafbe3.flac,0,default
+ee0476a119,916c6,बाल अदालतमा मुक्तिको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ee/ee0476a119.flac,0,default
+306eb023d1,1df77,गोठमा पुगेर भात,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/30/306eb023d1.flac,0,default
+8bb12af3bb,8ef94,रूपहरुमा रको अतिरिक्त,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8b/8bb12af3bb.flac,0,default
+6bb1f5d2a1,f07db,नेपाली र भोजपुरी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6b/6bb1f5d2a1.flac,0,default
+37273bdce8,2483a,विकासको लागि पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/37/37273bdce8.flac,0,default
+45ea34904e,a2a69,तपाईँले सुरू गरेका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/45/45ea34904e.flac,0,default
+82ce9b60d7,f4b4a,अब आम जनताहरू अँध्यारोबाट उज्यालोतिर लम्कन एउटै आवाज गुन्जाउँदै छन्।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/82/82ce9b60d7.flac,0,default
+9e6fe7f9c2,237a3,कुनै प्रकारले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9e/9e6fe7f9c2.flac,1,marker
+0fbcde8662,27e93,भन्ने बारेमा कुनै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0f/0fbcde8662.flac,1,marker
+922f8a6ffd,916c6,गिलास बनाई छानेर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/92/922f8a6ffd.flac,0,default
+59556d2bf2,aae92,टोकेई लेखिएको पाइन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/59/59556d2bf2.flac,1,marker
+ee4f2aa915,55c0f,यो सुन्निएर बढ्न थाल्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ee/ee4f2aa915.flac,0,default
+e1873205a0,c09aa,तुल्याएका छन् भने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e1/e1873205a0.flac,0,default
+bb9020fdc9,a1c52,कायम गरियोस्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb9020fdc9.flac,0,default
+9262f385f5,2846f,कि यो संसारमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/92/9262f385f5.flac,0,default
+44e51612c1,b0f78,चौँथो घरबाट,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/44/44e51612c1.flac,0,default
+0b78c6b680,95a0e,एक वर्षसम्म निरन्तर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0b/0b78c6b680.flac,0,default
+b8770977d4,84446,यस प्रदेशमा औषत,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b8/b8770977d4.flac,0,default
+64b5d42d5d,e7c22,कुनै हिज्जे वा व्याकरण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/64/64b5d42d5d.flac,1,marker
+10a810fc2e,75215,उक्त निर्णय त्रुटिपूर्ण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/10/10a810fc2e.flac,0,default
+9665629863,3e371,वनस्पतिको छेदन गर्दछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/96/9665629863.flac,0,default
+4ad12e7b0d,07a6a,बन्दुक नियन्त्रण योजना,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4a/4ad12e7b0d.flac,0,default
+878d9c03a1,839e7,अति नै न्यून देखिन्छन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/87/878d9c03a1.flac,0,default
+85190e3bab,a2a69,ओखलढुङ्गा जनसरकार प्रमुख,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/85/85190e3bab.flac,0,default
+1b7d801b3e,885af,बेलायती जेलहरू र पुराना,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1b/1b7d801b3e.flac,0,default
+7ef8e6d08c,e82ed,अवसरमा हुने गर्दछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7e/7ef8e6d08c.flac,0,default
+1806373856,89bd3,यस लग्नको कुण्डलीमा देवगुरु बृहस्पति दोस्रो र पाचौँ भावको मालिक हुने गर्दछ।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/18/1806373856.flac,0,default
+e9486c3aa6,916c6,चुनिनुभएको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e9/e9486c3aa6.flac,0,default
+f3dae6bf4a,1df77,एकसिङे गैंडा एकपटक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f3/f3dae6bf4a.flac,0,default
+3d7508e263,5c4b9,किसान र चिनियाँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3d/3d7508e263.flac,0,default
+601daf06de,29c22,नाम गरेका ब्राह्मण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/60/601daf06de.flac,0,default
+c3b5a17b1d,41b2c,कालिकोट जिल्लामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c3/c3b5a17b1d.flac,0,default
+95feffdf65,14abf,बनेको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/95/95feffdf65.flac,0,default
+08e2af0fa7,4c228,एउटा विचार राखेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/08/08e2af0fa7.flac,0,default
+0e693162b6,5f67a,अर्को कुरा दैलेख,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0e/0e693162b6.flac,0,default
+5487661f68,dcb32,देखि ७९४ का,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/54/5487661f68.flac,0,default
+5a81ed8734,bc051,छोरालाई सिकाउन चाहेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5a81ed8734.flac,0,default
+ec39b4be72,885af,सरकारमा गृहमन्त्री,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ec/ec39b4be72.flac,0,default
+f85eb88999,11542,उपन्यास लेखेँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f8/f85eb88999.flac,0,default
+f22facf51b,fc62e,छोराले बिहे गरेमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f2/f22facf51b.flac,0,default
+34e689c584,c09aa,राम्ररी लेख,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/34/34e689c584.flac,0,default
+c07c42968a,a2a69,वैराग्य जाग्नको निम्ति,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c0/c07c42968a.flac,0,default
+551fbf5a72,51175,सुइज क्राइसिसको बेलामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/55/551fbf5a72.flac,0,default
+74c2ad8699,25ff3,असरबारे देखाइएको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/74/74c2ad8699.flac,0,default
+4e47b97951,f4b4a,आफ्नो मृत्युका पूर्व,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4e/4e47b97951.flac,0,default
+abb39737c6,9fab8,एक प्रकारको घाँस हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ab/abb39737c6.flac,0,default
+02dd8a412e,20ebe,लेखिने लिङ्क मिलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/02/02dd8a412e.flac,0,default
+d3168e0fc7,df933,फतेहाबाद र पश्चिममा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d3/d3168e0fc7.flac,0,default
+c1d87079d4,68081,काली,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c1/c1d87079d4.flac,0,default
+cd9011676f,839e7,फुल्ने वनस्पति हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cd/cd9011676f.flac,0,default
+927822a71a,69801,जङ्गबहादुर राणा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/92/927822a71a.flac,0,default
+ed26675fe4,8f426,तपाईँले थोमास भन्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ed/ed26675fe4.flac,0,default
+9f6d973c84,01173,जीवहरू तथा उनको पूर्वजहरू,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9f/9f6d973c84.flac,0,default
+8691b64dd6,9fab8,गुणलाई बढी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/86/8691b64dd6.flac,0,default
+bbe2e8724f,916c6,यो अवस्था कायम,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bbe2e8724f.flac,0,default
+c2bd6bf210,95a0e,चुनिने पहिली महिला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c2bd6bf210.flac,0,default
+53062525d4,e7c22,आमाले बाबुको नाम,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/53/53062525d4.flac,0,default
+3d2347f017,4170b,मोहडा हो भने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3d/3d2347f017.flac,0,default
+6dbee00ebd,5935d,छुट्ट्याएको थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6d/6dbee00ebd.flac,0,default
+838e06272d,e7c22,हामीहरू पनि हौं,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/83/838e06272d.flac,0,default
+35b19d8d41,75215,अति पवित्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/35/35b19d8d41.flac,0,default
+dec6ecf299,1df77,जिरेल हुनुहुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/de/dec6ecf299.flac,0,default
+b2ed23ce69,34766,पुराना किला बिरला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b2/b2ed23ce69.flac,0,default
+4e852c7f95,fea0e,आफ्ना पतिको रूप,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4e/4e852c7f95.flac,0,default
+0a046c4c8c,d31e9,रचनाकालदेखि यी कथाहरूले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0a/0a046c4c8c.flac,0,default
+e04e681038,885af,नर्तकहरूको अखिल भारतीय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e0/e04e681038.flac,0,default
+744539a324,2846f,नागपञ्चमीका दिन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/74/744539a324.flac,0,default
+0d5bbc4fd7,41b2c,पर्नुअघि म बस्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0d/0d5bbc4fd7.flac,0,default
+9dd7e0a681,ee687,समर्थन गर्नुहोला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9dd7e0a681.flac,0,default
+665ce41529,3240f,समेतमा देखा पर्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/66/665ce41529.flac,0,default
+46ba36b818,b365e,तपाईँले चाहनुभएको सपोर्ट,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/46/46ba36b818.flac,0,default
+7bf735148f,aacd5,प्रदान गर्नु चाहे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7b/7bf735148f.flac,0,default
+e17c3bf068,8f426,भन्न सकिँदैन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e1/e17c3bf068.flac,0,default
+dc598b281b,fea0e,उनको राष्ट्रिय तथा अन्तर्राष्ट्रिय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/dc/dc598b281b.flac,0,default
+d867644dcf,07a6a,यसका साथै वैकल्पिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d8/d867644dcf.flac,0,default
+3f28ea2e3c,3e371,निर्णय लियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3f/3f28ea2e3c.flac,0,default
+fcb11f9cc7,abc37,सुकौरा फाँटका हरियाली,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fc/fcb11f9cc7.flac,0,default
+b2ee34fccf,4170b,छनौटका लागि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b2/b2ee34fccf.flac,0,default
+199f6e9a14,c4565,उसलाई पनि दाग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/19/199f6e9a14.flac,0,default
+4e1ddecb9b,84446,नेपालीमा अर्थ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4e/4e1ddecb9b.flac,0,default
+658ebf91c4,84446,कहिले आइपुगे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/65/658ebf91c4.flac,1,marker
+ef09dab717,55c0f,पढेर सुनाए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ef/ef09dab717.flac,0,default
+4430029f10,79c24,तन्नेरी पत्रिका एक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/44/4430029f10.flac,0,default
+94215c61e4,43655,कानमा तेल हाल्नु हुँदैन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/94/94215c61e4.flac,0,default
+8a8973aa62,39e3b,कालो जुरेबाज,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8a/8a8973aa62.flac,0,default
+7000b8e7a6,cb74d,विशेषज्ञहरूले इतिहासमा सबैभन्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/70/7000b8e7a6.flac,0,default
+f0e6007035,6c16b,त्यसलाई पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f0/f0e6007035.flac,0,default
+7b5a48567f,14abf,महेन्द्र राजमार्ग बनेपछि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7b/7b5a48567f.flac,0,default
+886545372d,e7c22,अन्तिम संस्कार भनेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/88/886545372d.flac,0,default
+79b1dea1d7,69801,संयुक्त राज्य अमेरिकासँग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/79/79b1dea1d7.flac,0,default
+ffe2dadb34,581da,अष्ट्रिया लेखमा धेरै नै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/ff/ffe2dadb34.flac,0,default
+a3a6fe7640,01173,विभिन्न प्रकारका फलफुलको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a3/a3a6fe7640.flac,0,default
+eab1096d33,06372,हायू रामेछाप र सिन्धुलीमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ea/eab1096d33.flac,0,default
+b9e0a53c9d,39e3b,श्रद्धान्जलि स्वरूप थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b9/b9e0a53c9d.flac,0,default
+b0acc75067,47075,केरा जस्तै महत्त्वपूर्ण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b0/b0acc75067.flac,1,marker
+c2bbbc48fa,b4e60,प्रतिदिन अधिकाधिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c2bbbc48fa.flac,0,default
+980a0dffc3,885af,तर जिल्लाहरू भने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/98/980a0dffc3.flac,0,default
+45438e39da,237a3,यो पृष्ठ स्थान,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/45/45438e39da.flac,0,default
+5a3c151f02,6c1a9,प्रजातान्त्रिक आन्दोलनमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5a3c151f02.flac,0,default
+c004ce25ea,e82ed,वेतन दिएर राखियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c0/c004ce25ea.flac,0,default
+ba4425e0aa,79c24,नीतिहरूका कारण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/ba/ba4425e0aa.flac,0,default
+4ce03abe64,297d5,मानिसहरूले समान वेतन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4c/4ce03abe64.flac,0,default
+a88ec90584,b0bba,यसमा कुनै नयाँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a8/a88ec90584.flac,1,marker
+837936e647,f8188,यस जातिमा कर्ण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/83/837936e647.flac,0,default
+eb6f47e358,0bd28,पनि आवश्यकतानुसार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/eb/eb6f47e358.flac,0,default
+65b9c4388f,df933,चिनियाँ लेखमा भेटिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/65/65b9c4388f.flac,0,default
+0b1e5c6beb,0bd28,मान्नुले इन्कार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0b/0b1e5c6beb.flac,0,default
+d30bb5cc63,f4b4a,पनि नरहने भनेर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d3/d30bb5cc63.flac,0,default
+3c131182b0,76dab,यता उता भएछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3c/3c131182b0.flac,0,default
+9eeabaad5f,f4b4a,ग्रन्थिहरूद्वारा बनाइन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9e/9eeabaad5f.flac,0,default
+56b332fb2b,c09aa,अवगत छु,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/56/56b332fb2b.flac,0,default
+cb61f372ed,06372,धर्महरू आफ्नै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cb/cb61f372ed.flac,0,default
+48b9cb3e85,25ff3,भाग ३ मौलिक हक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/48/48b9cb3e85.flac,0,default
+ac1e74ac49,0bd28,आजको एक हजार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ac/ac1e74ac49.flac,0,default
+c4b8f20f24,07179,यस बाहेक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c4/c4b8f20f24.flac,0,default
+bb21b5cc21,1df77,अस्पताल वा चिकित्सालय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb21b5cc21.flac,0,default
+1ad2d3f260,e455a,जस्तो देख्न सकिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1a/1ad2d3f260.flac,1,marker
+8dce377bcf,43655,१४ जुलाई २०१०,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8d/8dce377bcf.flac,0,default
+60c88985a3,6c1a9,राई किरात राष्ट्रिय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/60/60c88985a3.flac,0,default
+8be9843972,5f67a,कुरा थाहा पाए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8b/8be9843972.flac,0,default
+09e87c63bf,d0756,र बेसिक फाउन्डेसनको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/09/09e87c63bf.flac,0,default
+4050d0732b,69801,२४ परगना जिल्ला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/40/4050d0732b.flac,0,default
+70a783821f,a2a69,आइपुग्दा पनि पर्चाको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/70/70a783821f.flac,0,default
+0a551d60d9,d0756,दान गरिएको थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0a/0a551d60d9.flac,0,default
+8b035877f0,fc62e,विचार मिश्रित थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8b/8b035877f0.flac,0,default
+ae60fa9f35,4b140,क्रियाकलाप नदेख्दा ज्यादै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ae/ae60fa9f35.flac,0,default
+5d02d840e6,237a3,सञ्चारका नयाँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5d/5d02d840e6.flac,0,default
+b996ec09e2,0bd28,गरी हाल सुनिने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b9/b996ec09e2.flac,0,default
+7e8ec33769,e455a,साथै मौलिक थर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7e/7e8ec33769.flac,0,default
+02e28a1e72,84446,बाह्र भोल्टको करेन्ट,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/02/02e28a1e72.flac,0,default
+be616aa051,2ddbf,यस पर्वका समयमा थारू बस्तीमा जुनसुकै युवती जुनसुकै युवकलाई र्‍याखर्‍याख पारिरहेका भेटिन्छन्।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/be/be616aa051.flac,0,default
+a684bc8554,4c228,एसियामा अवस्थित एउटा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a684bc8554.flac,0,default
+8655b33cf8,69801,अवतार लिएको बताइन्छ।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/86/8655b33cf8.flac,0,default
+3bf8db4c3f,69801,यहाँले गर्नुभएको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3b/3bf8db4c3f.flac,0,default
+b3fe9915d3,12694,अन्य परदेशीहरूलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b3/b3fe9915d3.flac,0,default
+30993a6c68,f4b4a,१९ जुलाईका दिन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/30/30993a6c68.flac,0,default
+fc8cc47506,12694,परिवर्तन गरेर वार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fc/fc8cc47506.flac,0,default
+f746279a48,14abf,त्यस विभक्त खण्डको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f7/f746279a48.flac,0,default
+87c25e3ea1,e7c22,पनि कारणले गर्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/87/87c25e3ea1.flac,0,default
+762525cc28,9fab8,वा मियाग दोङ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/76/762525cc28.flac,0,default
+5aa255dfea,2846f,त्यस्ता परिवारमा जान्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5aa255dfea.flac,0,default
+1852a51223,84446,कालोपोतो बढ्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/18/1852a51223.flac,0,default
+b0b4e6282c,51175,क्षत्रिय ब्राह्मणोचित व्यवहार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b0/b0b4e6282c.flac,0,default
+46d4980df9,d31e9,निजी क्याम्पस हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/46/46d4980df9.flac,0,default
+605a4e04c2,9a075,सकेको छैन किनभने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/60/605a4e04c2.flac,1,marker
+ab93d94744,55c0f,पटनाको मुख्य जनजीवन अङ्ग तथा मिथिला प्रदेशहरूबाट एकदम प्रभावित छ।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ab/ab93d94744.flac,0,default
+8a3888641d,e72b0,सँग केही दिन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8a/8a3888641d.flac,1,marker
+5115d82b45,07a6a,राणाकालको १०४ वर्ष,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/51/5115d82b45.flac,0,default
+3ed82c22c5,fea0e,दुईटै आँखाले भिन्नभिन्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3e/3ed82c22c5.flac,0,default
+f9b04b1c4e,276bb,कमजोर बन्दै गयो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f9/f9b04b1c4e.flac,0,default
+ae2d010eac,55c0f,घाँम उदाउने भागतर्फको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ae/ae2d010eac.flac,0,default
+57aea4cf68,3e371,नजीक हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/57/57aea4cf68.flac,0,default
+7c68cff792,06372,भविष्यमा कुनै पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7c/7c68cff792.flac,1,marker
+e1c20ab76a,5f67a,काली माईस्थान सिद्धबाबा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e1/e1c20ab76a.flac,0,default
+9c463a63bf,25ff3,पूजा गरेको हे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9c/9c463a63bf.flac,0,default
+c5ed9f8f9e,fea0e,योनिको भित्र या,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c5/c5ed9f8f9e.flac,0,default
+e8f83e46df,df933,तय भएको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e8/e8f83e46df.flac,0,default
+9f07869574,69801,आफ्नो धनुष राखेर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9f/9f07869574.flac,0,default
+079955894b,75215,जसको स्वाद,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/07/079955894b.flac,0,default
+70d3a4cc76,27e93,नक्कली जहाज,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/70/70d3a4cc76.flac,0,default
+f4e6ddc5ca,3e371,आधुनिक खेलहरूका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f4/f4e6ddc5ca.flac,0,default
+7c56242ebb,06372,एउटा टोल हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7c/7c56242ebb.flac,0,default
+87cfc4309a,2483a,दिने गरेको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/87/87cfc4309a.flac,0,default
+56db043074,d8b68,बियोको अन्तिम स्थानको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/56/56db043074.flac,0,default
+0d3db224f7,a3cce,नेपाल बाहिरका नेपालीको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0d/0d3db224f7.flac,0,default
+c0058417ea,885af,प्रयास भएकामा यसलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c0/c0058417ea.flac,0,default
+ec116065b9,34766,मत दिनु पर्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ec/ec116065b9.flac,0,default
+5b49f73397,27e93,सो विषयमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5b/5b49f73397.flac,0,default
+babb888e5b,14abf,कला र संस्कृति,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/ba/babb888e5b.flac,0,default
+a9e855c52e,a3cce,आरम्भमा यसका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a9/a9e855c52e.flac,0,default
+df8a5f93b5,95a0e,पिउन योग्य पानी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/df/df8a5f93b5.flac,0,default
+b270c9b720,47075,अञ्चल पर्वत जिल्लामा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b2/b270c9b720.flac,0,default
+0630499d60,fb429,सङ्गीत र लेखनको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/06/0630499d60.flac,0,default
+1e26db907f,885af,श्लोक ८ जो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1e/1e26db907f.flac,0,default
+591432f85e,89bd3,त्यसको साथमा कछाड,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/59/591432f85e.flac,0,default
+0ed34c79c2,237a3,मङ्गल तथा चन्द्रमाको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0e/0ed34c79c2.flac,0,default
+d1be96eb29,2ee53,छोरा प्रकाशमान सिंह,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d1/d1be96eb29.flac,0,default
+9aa96f9ae4,0bd28,साहित्यक्षेत्रमा कलम चलाउँदै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9a/9aa96f9ae4.flac,0,default
+387f0a29be,d8b68,आदिवासीको परिभाषाभित्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/38/387f0a29be.flac,0,default
+ea01f7fbaa,43655,वर्गीकरण बारेको विस्तृत,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ea/ea01f7fbaa.flac,0,default
+db076a728a,581da,षड्यन्त्र रचियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/db/db076a728a.flac,0,default
+674130c060,5c4b9,धार वर्षेनी परिवर्तन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/67/674130c060.flac,0,default
+c446caf677,ee687,झापामा पक्राउ परे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c4/c446caf677.flac,0,default
+6ac779d9de,2771e,चरणको कोमल गाथ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6a/6ac779d9de.flac,0,default
+5075b57e1a,f07db,यसै अवधिमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/50/5075b57e1a.flac,0,default
+9f72e7c6a4,916c6,गोर्खाधर्मको विकास,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9f/9f72e7c6a4.flac,0,default
+379ab8eaa9,b0f78,निर्वाचनमा हराएका थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/37/379ab8eaa9.flac,0,default
+d65e5b929a,02e53,सम्बोधन हुन सकेको छैन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d6/d65e5b929a.flac,1,marker
+e2d0a82609,55c0f,हिजो एक सन्देश,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e2/e2d0a82609.flac,0,default
+8c8dfe85a9,9fab8,वितरण हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8c/8c8dfe85a9.flac,0,default
+65c54d71a7,8ef94,बाहिरी भाग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/65/65c54d71a7.flac,0,default
+da1318e83e,76dab,हातहतियारको व्यवस्था मिलाए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/da/da1318e83e.flac,0,default
+153c0ea5d2,8f426,उसैले मलाई मेरो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/15/153c0ea5d2.flac,0,default
+13f97ef057,47075,अस्पताल आवश्यक छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/13/13f97ef057.flac,0,default
+663612e414,43655,रूपान्तरणको तयारीमा छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/66/663612e414.flac,0,default
+7793225ec3,8570d,जिल्लाको जिरादेई नामक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/77/7793225ec3.flac,0,default
+1214247160,14abf,अहस्ताक्षरित टिप्पणी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/12/1214247160.flac,0,default
+de0c2966c6,5935d,जान्नुहुन्छ भने त्यो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/de/de0c2966c6.flac,0,default
+5c7f14cc18,76dab,गल्ती बाहेक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5c/5c7f14cc18.flac,0,default
+4f84bf3844,9fab8,एड्स परियोजना न्यु,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4f/4f84bf3844.flac,0,default
+a20338bd6d,581da,११ श्लोक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a2/a20338bd6d.flac,0,default
+46053ce5e8,f4b4a,विद्यालयहरूमा लोकतन्त्र कक्षा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/46/46053ce5e8.flac,0,default
+67803054bc,ee687,पुर्खाको सम्झनामा पूर्णिमाका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/67/67803054bc.flac,0,default
+9fd7f9047c,8ef94,धन जुटाउनमा तनमन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9f/9fd7f9047c.flac,0,default
+fb96ada159,f916a,विवरण छन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fb/fb96ada159.flac,0,default
+ee76067963,07a6a,३२४ देखि अनुच्छेद,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ee/ee76067963.flac,0,default
+bd1397c53b,01173,यो भुटानको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bd/bd1397c53b.flac,0,default
+df42e6e507,839e7,आफ्नो जीवन जोखिममा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/df/df42e6e507.flac,0,default
+5f73081e61,b0f78,जिल्लामा शासन गरेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5f/5f73081e61.flac,0,default
+c88f8f2e9c,c09aa,र सांस्कृतिक सम्बन्ध,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c8/c88f8f2e9c.flac,0,default
+d5ac4d8c04,4c228,आइल्यान्डमा एउटा नयाँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d5/d5ac4d8c04.flac,0,default
+71b43ae588,f9558,कविता सङ्ग्रह वटवृक्षको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/71/71b43ae588.flac,0,default
+b77e21ff1a,fea0e,यो क्रान्तिकारी सरकार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b7/b77e21ff1a.flac,0,default
+f1ee8581a1,5f67a,मष्तिस्क रोगद्वारा पीडित,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f1ee8581a1.flac,0,default
+841a738d93,551a5,श्रम आर्थिक अवसर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/84/841a738d93.flac,0,default
+1df88c4cb3,43655,माओवादीको अग्रगामी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1d/1df88c4cb3.flac,0,default
+4d33e27971,8f426,मान्दै आएका शुद्धोधनका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4d/4d33e27971.flac,0,default
+5a0d591b3c,6c16b,अध्ययन अनुसन्धान अध्यापनमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5a0d591b3c.flac,0,default
+dd577c0be0,27e93,कत्ति मान्छेलाई यसले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/dd/dd577c0be0.flac,0,default
+3c23716ea5,297d5,गरिरहेको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3c/3c23716ea5.flac,0,default
+a7c302d7b7,541e4,यसको विपरीत नेपालमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a7/a7c302d7b7.flac,0,default
+4b8af5c4ea,ee687,अङ्ग डुबाउनाले पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4b/4b8af5c4ea.flac,0,default
+a6edb0d442,1a81b,अरू द्वारा भएको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a6edb0d442.flac,0,default
+05bb5da5a7,885af,अपलोड गर्दा सोको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/05/05bb5da5a7.flac,0,default
+0599b2988f,bc051,माटो र पानीमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/05/0599b2988f.flac,0,default
+89624987fa,ee687,लास लैजाने चलन छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/89/89624987fa.flac,0,default
+ef2df0b35d,07a6a,श्री शारदा माध्यमिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ef/ef2df0b35d.flac,0,default
+d37f2aa88f,a3cce,जोसुकै प्रधानमन्त्री भए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d3/d37f2aa88f.flac,0,default
+0ac158c67f,f4b4a,कुनै कपडाले छानिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0a/0ac158c67f.flac,1,marker
+f16f0c1320,6c16b,अन्य भाषा परिवारको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f16f0c1320.flac,0,default
+1cf332f669,f07db,अभिनेता अमिताभ बच्चनले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1c/1cf332f669.flac,0,default
+54b3f9023d,ee687,अरू साथीहरूले मलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/54/54b3f9023d.flac,0,default
+06f2fb35e3,20ebe,कार्य भएकाले निर्माण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/06/06f2fb35e3.flac,0,default
+01ee7b87dd,fc62e,आविष्कार गरेर किराँतक्षेत्रमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/01/01ee7b87dd.flac,0,default
+cda3420612,55c0f,हुने पत्रिका हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cd/cda3420612.flac,0,default
+69478f28c2,55c0f,जाने भो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/69/69478f28c2.flac,0,default
+d784eabb75,3240f,राजाहरूलाई जितेर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d7/d784eabb75.flac,0,default
+56aaabbfd8,3e371,लेखक पनि भएकोले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/56/56aaabbfd8.flac,0,default
+d133a9695e,0a094,अर्जुनधारा धाम,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d1/d133a9695e.flac,0,default
+db43f3a610,29c22,नदीनालाहरू हुन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/db/db43f3a610.flac,0,default
+5e6b387ac1,9fab8,जिल्लाको घान्द्रुकबाट काम,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5e/5e6b387ac1.flac,0,default
+4703518840,f9558,निस्केर मान सरोवर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/47/4703518840.flac,1,marker
+43c572789f,e455a,एक टोली नेपालको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/43/43c572789f.flac,0,default
+d35e4a30e8,95a0e,निम्न रूपले वर्गीकृत,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d3/d35e4a30e8.flac,0,default
+c4c9e0d773,76dab,पुरुषले निष्ठापूर्वक पवित्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c4/c4c9e0d773.flac,0,default
+1271da096f,95a0e,कथा निबन्ध लेख्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/12/1271da096f.flac,0,default
+d579a554bc,11542,त्यसमा अचम्म मान्नु,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d5/d579a554bc.flac,0,default
+9963514637,11542,भएका हर्रा बर्रो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/99/9963514637.flac,0,default
+a7b73a551f,fb429,भएको छ त्यहाँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a7/a7b73a551f.flac,0,default
+775fe8786c,c4565,हाम्रो पुस्ताले जान्दासम्म,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/77/775fe8786c.flac,0,default
+c5d7f66f37,e82ed,प्रसारण उद्योगहरूको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c5/c5d7f66f37.flac,0,default
+631c014612,6c1a9,प्युठान जिल्ला एक परिचय प्युठान जिल्ला नेपालको मध्यपश्चिमाञ्चल विकास क्षेत्रमा अवस्थित एक पहाडी जिल्ला हो।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/63/631c014612.flac,0,default
+0d88f1c5ce,1a81b,उपाधि जितेका छन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0d/0d88f1c5ce.flac,0,default
+12aba033a5,47075,एकछिन कुस्ती खेलौँला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/12/12aba033a5.flac,0,default
+3d5ff69b8f,d0756,फेरि त्यसपछि इन्डिया,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3d/3d5ff69b8f.flac,0,default
+8d0479e197,39e3b,च्यानाम नेपालको पूर्वाञ्चल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8d/8d0479e197.flac,0,default
+6de85465b3,4b59a,तर युटिएलले मोबाइल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6d/6de85465b3.flac,0,default
+0633c64618,47075,कृपया वार्तालाप पृष्ठमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/06/0633c64618.flac,0,default
+55de2b8893,a2a69,प्रस्तावना दिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/55/55de2b8893.flac,0,default
+b7b31c5884,c4565,यस पृष्ठको अन्तिम,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b7/b7b31c5884.flac,0,default
+f13a34f850,b4e60,परशुरामले उसका हजार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f13a34f850.flac,0,default
+1b3f577e16,dcb32,यस गाउँमा सैनिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1b/1b3f577e16.flac,0,default
+ad86e1ed85,4170b,मेरो यो पदक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ad/ad86e1ed85.flac,0,default
+43e7212ac2,8570d,यो खबरले राजारानी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/43/43e7212ac2.flac,0,default
+3d242ddc03,68081,पनि फरक पर्दैन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3d/3d242ddc03.flac,0,default
+0afc0f59aa,41b2c,विभिन्न देशहरूका सरकारका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0a/0afc0f59aa.flac,0,default
+b4dc1c1eab,aacd5,कुरामा भेटौँ न त,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b4/b4dc1c1eab.flac,0,default
+79e5d6b1a6,a3cce,त्यसको गुण क्रिया,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/79/79e5d6b1a6.flac,0,default
+9b844a8a61,9fab8,विश्लेषणसँग बायोप्सीबाट,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9b/9b844a8a61.flac,0,default
+985fb2592f,79c24,राजनैतिक दलहरूबाट सहयोग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/98/985fb2592f.flac,0,default
+0094bbba5d,d0756,रे पनि भनिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/00/0094bbba5d.flac,0,default
+ca3b7d3946,237a3,क्षेत्र हुन्छ जसको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ca/ca3b7d3946.flac,0,default
+36dbbb6632,fea0e,भीमसेन थापाले निर्माण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/36/36dbbb6632.flac,0,default
+c7ae83fa3f,df933,तयार पारिएको नेपालको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c7/c7ae83fa3f.flac,0,default
+c64d386420,a3cce,साल त्यसले बनारसमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c6/c64d386420.flac,0,default
+f099d9e8cd,07179,परिभाषा दिइएको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f0/f099d9e8cd.flac,0,default
+d5289e3028,5935d,त्यस अल्लाहतर्फ गरेँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d5/d5289e3028.flac,0,default
+8336593081,d8b68,५ जना अभियुक्तलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/83/8336593081.flac,0,default
+7c19136b3c,6c16b,युद्धमा केन्द्रित हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7c/7c19136b3c.flac,1,marker
+7bef60849e,bc051,हुन्छ विषम चरण,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7b/7bef60849e.flac,0,default
+761f980855,39e3b,शनिको दृष्टिलाई खराब हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/76/761f980855.flac,0,default
+428b3b1731,92fd3,बस्दै आएका छन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/42/428b3b1731.flac,0,default
+d26963c7ff,fd362,सरकारले कोरियाली युद्धको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d2/d26963c7ff.flac,0,default
+da439fbb33,92fd3,कालीको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/da/da439fbb33.flac,0,default
+638eda37c8,1a81b,गरी सिँसिँ गरेर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/63/638eda37c8.flac,0,default
+7816e11069,aae92,अपराध भयो भने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/78/7816e11069.flac,0,default
+006c4b9a60,95a0e,ख्याकको त भोटो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/00/006c4b9a60.flac,0,default
+31c072dcb2,cb74d,दुःखी भएका थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/31/31c072dcb2.flac,0,default
+81d039104e,27e93,मानिसहरू त्यहाँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/81/81d039104e.flac,0,default
+8f6857e59f,63255,कलाकार अस्टिन कुचरसँग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8f/8f6857e59f.flac,0,default
+bc5fad1e24,39e3b,ती दुबै मित्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bc/bc5fad1e24.flac,0,default
+37ae9339ca,0bd28,आक्रमण गरेको घटनाले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/37/37ae9339ca.flac,0,default
+cef2e6b309,02e53,जगतपुर शब्दले निम्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ce/cef2e6b309.flac,0,default
+9251dafabf,9a075,नुहाउनाले निको भयो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/92/9251dafabf.flac,0,default
+09a3662b98,a5514,चन्द्र राशिलाई नै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/09/09a3662b98.flac,0,default
+dd0893d347,d0756,विवाह भनिन्थ्यो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/dd/dd0893d347.flac,0,default
+1e09a6d31a,fd362,गृहयुद्धको बिउ रोप्यो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1e/1e09a6d31a.flac,0,default
+e5f960ba51,2ee53,मूर्त रूपहरू हुन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e5/e5f960ba51.flac,0,default
+b609d72849,d0756,संस्थागत गर्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b6/b609d72849.flac,0,default
+c8d74cf8a9,55c0f,नगरकोट हत्याकाण्ड नेपालको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c8/c8d74cf8a9.flac,0,default
+80a0dc3ee2,4c228,सफल बने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/80/80a0dc3ee2.flac,0,default
+428df60f3b,5c4b9,झमन्पुर भन्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/42/428df60f3b.flac,0,default
+0d0aa3a951,12694,शानसँग खडा छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0d/0d0aa3a951.flac,0,default
+e63ab55550,06372,तिनका छोरा अमित,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e6/e63ab55550.flac,0,default
+852f167ada,34766,केही कृतिहरू,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/85/852f167ada.flac,1,marker
+ac1e34cfc6,2ddbf,५३ व्यक्तिगत चन्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ac/ac1e34cfc6.flac,0,default
+89cdf7b6dc,84446,केसीले ३ वटा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/89/89cdf7b6dc.flac,1,marker
+b10720b6c0,fd362,धकेलिएका छन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b1/b10720b6c0.flac,1,marker
+e9bfe3f7e6,34766,ग्राम हरियो पातलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e9/e9bfe3f7e6.flac,0,default
+1b0b465312,1df77,बेलनाकार काठको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1b/1b0b465312.flac,0,default
+15153efa9a,d8b68,विधवा बनाउने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/15/15153efa9a.flac,0,default
+8884b51793,885af,यस क्षेत्रको शिक्षा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/88/8884b51793.flac,0,default
+48b88df382,b0bba,यसले गान्तोकमा हरिश्चन्द्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/48/48b88df382.flac,0,default
+1c5f81f144,55c0f,मध्य कालमा मन्त्र प्रयोग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1c/1c5f81f144.flac,0,default
+6ec6d411c3,2526c,उनको फलामे खेल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6e/6ec6d411c3.flac,0,default
+e72d1d480f,f9558,ठाउँमा नुहाउन आउने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e7/e72d1d480f.flac,0,default
+e88b2a11f2,4b59a,पाइएको थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e8/e88b2a11f2.flac,0,default
+819015c6f5,e455a,त्यसलाई गीताको ज्ञान,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/81/819015c6f5.flac,0,default
+a1237d4b04,2483a,इस्सरसँग एक द्वन्द्वको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a1/a1237d4b04.flac,0,default
+3054886563,41b2c,विष्णुको नाम गोपाल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/30/3054886563.flac,0,default
+e8e3063485,39e3b,गर्दा परिवर्तन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e8/e8e3063485.flac,0,default
+4d61fbff63,b77af,यस कार्बन माइक्रोफोनलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4d/4d61fbff63.flac,0,default
+15eec3a40a,63255,जनकपुर अञ्चल आयुर्वेद,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/15/15eec3a40a.flac,0,default
+5bbf59acda,43655,टाइम्समा पनि फिचर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5b/5bbf59acda.flac,0,default
+a568a27443,b4e60,जावाफ दिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a5/a568a27443.flac,0,default
+0180cfda25,55c0f,मन्दिरको पश्चिम,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/01/0180cfda25.flac,0,default
+056141c6dc,41b2c,उनको जन्म सन् १७०४ को डिसेम्बरमा अहिलेको सिक्किम र पाँचथरको सीमावर्ती क्षेत्रमा भएको थियो।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/05/056141c6dc.flac,0,default
+a6c6b026fb,5c4b9,लगभग ६० गुणहरू,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a6/a6c6b026fb.flac,0,default
+cc63cd85a8,a1c52,यो देवकार्यमा चलाइने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cc/cc63cd85a8.flac,0,default
+cd87cfbcf9,d31e9,भने पुन जलाएर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cd/cd87cfbcf9.flac,0,default
+b4ea5dc0a1,06372,नग्न मोडेल हुन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b4/b4ea5dc0a1.flac,0,default
+aefde77cf5,0a094,मगरहरूको मुख्य,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ae/aefde77cf5.flac,0,default
+9d6e3c1b7c,d31e9,यो विद्यालय बिस,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9d6e3c1b7c.flac,0,default
+d8c58d90aa,01173,घना वस्ती भएको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d8/d8c58d90aa.flac,0,default
+cd14f3bde8,e455a,अभियन्ता हुन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cd/cd14f3bde8.flac,0,default
+369c5bbb36,b0bba,७५ जिल्ला र १४,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/36/369c5bbb36.flac,0,default
+5bc39e4af7,fb429,यसै प्रकार,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5b/5bc39e4af7.flac,0,default
+9de0589278,2ee53,साहित्यकार रमेश विकलद्वारा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9de0589278.flac,0,default
+3058491e20,916c6,संयुक्त राज्य अमेरिका पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/30/3058491e20.flac,0,default
+8ff649c1f6,06372,भने हुने छैनन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8f/8ff649c1f6.flac,0,default
+14885d36bd,8570d,ग्रहलाई युद्धको देउताको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/14/14885d36bd.flac,0,default
+be828f3eab,ee687,पृथ्वी दिवस,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/be/be828f3eab.flac,0,default
+7dc92ffb94,a3cce,कपडाले छोपिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7d/7dc92ffb94.flac,0,default
+49f3643441,c09aa,जिल्ला पूर्व १ नं,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/49/49f3643441.flac,0,default
+c918cdb07d,e82ed,बोसो सबैभन्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c9/c918cdb07d.flac,0,default
+8a6e45ad09,0bd28,पुस्तकका प्रबन्धक ढकाल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8a/8a6e45ad09.flac,0,default
+bb8c401349,29c22,प्रतिलिपि गरिदिउँला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb8c401349.flac,0,default
+dacc0a20aa,885af,उक्त जेलमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/da/dacc0a20aa.flac,0,default
+51a858645b,c4565,नेपाल १५७ औं राष्ट्र हो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/51/51a858645b.flac,0,default
+59cb016968,1df77,रिसाएका ब्राह्मणहरू र राईहरूले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/59/59cb016968.flac,0,default
+f708a0fbfb,55c0f,नेपाल साप्ताहिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f7/f708a0fbfb.flac,0,default
+bb9a09b03c,14abf,मानसिक सन्तुलन काठमाडौँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb9a09b03c.flac,0,default
+cab265a1ec,f9558,१२ किमी पक्की,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ca/cab265a1ec.flac,0,default
+a863c90073,14abf,कुल जनसङ्ख्याको करिब,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a8/a863c90073.flac,0,default
+d4410f92f1,c09aa,खारिन पाउँछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d4/d4410f92f1.flac,0,default
+bc2bc38a50,fea0e,अहिले केही सहयोग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bc/bc2bc38a50.flac,1,marker
+cb55c17a26,b0bba,र उनको मिसनका लागि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cb/cb55c17a26.flac,0,default
+96bd0854c8,84446,हलिउड नायिका थिइन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/96/96bd0854c8.flac,0,default
+f68b074d27,75215,स्वास्थ्य जस्ता जनताका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f6/f68b074d27.flac,0,default
+aac7e35b46,885af,तथा सबै भन्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/aa/aac7e35b46.flac,0,default
+8bcea61b00,9fab8,५७ डिग्री सेल्सियस,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8b/8bcea61b00.flac,0,default
+dc3929792a,f8188,पनि विषालु च्याउमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/dc/dc3929792a.flac,0,default
+f1de71d5e3,ceb25,उक्त समयमा उनी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f1de71d5e3.flac,0,default
+b16b92ba49,14abf,आफूलाई सुरक्षित गर्दछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b1/b16b92ba49.flac,0,default
+96d07a555e,8f426,डबलिनको ओ टु एरेना,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/96/96d07a555e.flac,0,default
+84cf9c28df,d0756,आफ्नो जीवनको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/84/84cf9c28df.flac,0,default
+073a263108,8ef94,मैले पढ्न पाइन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/07/073a263108.flac,0,default
+cc961dacb2,69801,गरेर उपवास बसी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cc/cc961dacb2.flac,0,default
+a9a63cc635,f9558,मूर्ति पूजा गरिरहन्छौँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a9/a9a63cc635.flac,0,default
+b090ffcb03,95a0e,गरेपछि आइएमएफको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b0/b090ffcb03.flac,0,default
+6202e941b6,6c16b,क्षेत्रको विकास र प्रबर्द्धन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/62/6202e941b6.flac,0,default
+d1b31befc1,a3cce,तपाइहरूलाई बुझाएँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d1/d1b31befc1.flac,0,default
+54f01a4ef0,63255,लागेको लिइन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/54/54f01a4ef0.flac,0,default
+a90a8562a4,01173,एकका स्थानलाई बुड्सले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a9/a90a8562a4.flac,0,default
+a28c0d36c6,25ff3,भारतको स्वतन्त्रता दिवसमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a2/a28c0d36c6.flac,0,default
+61da5dc7f3,1a81b,विकिमा सम्पादन सुरु,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/61/61da5dc7f3.flac,0,default
+cb468cf06d,e82ed,यो लगभग ३०,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cb/cb468cf06d.flac,0,default
+dd60d0ec28,5935d,यहाँलाई कुनै किसिमको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/dd/dd60d0ec28.flac,1,marker
+41346c9e1f,e82ed,प्रचार भए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/41/41346c9e1f.flac,0,default
+1d6c84a604,b4e60,वाल्मिकीद्वारा उच्चारित,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1d/1d6c84a604.flac,0,default
+4128b04125,f9558,जङ्गलैजङ्गल पैदल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/41/4128b04125.flac,0,default
+e28f71f0f5,25ff3,र वस्तुहरूका विनिमयद्वारा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e2/e28f71f0f5.flac,0,default
+455da178cd,cb74d,छोराहरूमा जेठो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/45/455da178cd.flac,0,default
+635df09f47,06372,तपाईँमा प्रबन्धक बन्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/63/635df09f47.flac,0,default
+0c7edc20fe,d31e9,यो कार्बनडाईअक्साइड,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/0c/0c7edc20fe.flac,0,default
+7851b17c46,b365e,जसलाई मेडिकेयर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/78/7851b17c46.flac,1,marker
+e1ccbe8cdf,3240f,विपक्षीहरुले सरकार टिक्न नदिने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e1/e1ccbe8cdf.flac,0,default
+ec7aa69165,55c0f,तर्नु एउटा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ec/ec7aa69165.flac,0,default
+307b715dd7,2ddbf,साथीहरूलाई आफन्त माने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/30/307b715dd7.flac,0,default
+3be1ece02f,2771e,रूपमा सोडियम वेलप्रोरेटको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3b/3be1ece02f.flac,0,default
+6df04b4da4,02e53,सहभागी गराई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6d/6df04b4da4.flac,0,default
+322f6134cd,4170b,भरि हुनेछ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/32/322f6134cd.flac,0,default
+5769d16086,c09aa,आइ एम अ वुमन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/57/5769d16086.flac,0,default
+d0504b8323,e7c22,बहुमतका साथ अस्ट्रेलियाका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d0/d0504b8323.flac,0,default
+fdaccbe262,9a075,क्याम्पसबाट निकालियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fd/fdaccbe262.flac,0,default
+001907805e,f4b4a,दृष्टिकोणले किराँती विशेषता,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/00/001907805e.flac,0,default
+da6242142b,fb429,साइबेरियामा जन्मिएका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/da/da6242142b.flac,0,default
+f29007a75b,47075,घाइतेहरूलाई उपचार गर्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f2/f29007a75b.flac,0,default
+580b9db213,34766,बच्चा मूल नक्षत्रमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/58/580b9db213.flac,0,default
+84723a1890,4b140,ढुङ्गा पनि प्राकृतिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/84/84723a1890.flac,0,default
+74f314a86e,fd362,२ वेधी किरणहरू,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/74/74f314a86e.flac,0,default
+c1c87c9012,916c6,कदापि होइन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c1/c1c87c9012.flac,0,default
+5f9837ce75,d31e9,पनि संयुक्त जनमोर्चाको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5f/5f9837ce75.flac,0,default
+ca958fd430,55c0f,जनता विद्यालय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ca/ca958fd430.flac,0,default
+7513072cc0,41b2c,खोज्न थालेँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/75/7513072cc0.flac,0,default
+858cb15d5a,297d5,उनी काठमाडौँको हिमालयन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/85/858cb15d5a.flac,0,default
+bddafde828,df933,भएको र अर्को,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bd/bddafde828.flac,0,default
+ad9ff2f66c,fd362,लोथर र मनहरी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ad/ad9ff2f66c.flac,0,default
+03afa53415,b77af,बनेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/03/03afa53415.flac,0,default
+137da26059,89bd3,टिकाथली नेपालको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/13/137da26059.flac,0,default
+9e5108eb6a,34766,नेताहरूका लागि र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9e/9e5108eb6a.flac,0,default
+80949779d3,d31e9,विज्ञान बढी ६,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/80/80949779d3.flac,0,default
+67b79fa969,0bd28,समय बिहान,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/67/67b79fa969.flac,0,default
+7f574ab5b7,89bd3,१सय २० प्रतिशतले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/7f/7f574ab5b7.flac,0,default
+b7de0dbdf4,297d5,सुविधा छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b7/b7de0dbdf4.flac,0,default
+f914d9b391,581da,बुद्ध परम्परालाई हेर्नुपर्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f9/f914d9b391.flac,0,default
+6a02d80282,b0f78,हस्ताक्षर गर्न नभुल्नुहोला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6a/6a02d80282.flac,0,default
+ea5dc3c1fc,b4e60,यस परिसरका बाहिर दर्शनी गेट शिव मन्दिर र दोकानहरू छन्।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/ea/ea5dc3c1fc.flac,0,default
+4023037206,297d5,ध्यान उक्त तस्वीरमै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/40/4023037206.flac,0,default
+3e8d76350e,f9558,स्काइनेटको सन फ्रान्सिस्को,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3e/3e8d76350e.flac,0,default
+a73b7313ca,237a3,भएको हुनसक्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a7/a73b7313ca.flac,0,default
+8445306789,01173,एक भागमा सञ्चय,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/84/8445306789.flac,0,default
+532cb780fe,885af,कम त्यस्तामा पनि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/53/532cb780fe.flac,0,default
+18cdf5acd3,f9558,पैटरसनको प्रसिद्ध कविता,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/18/18cdf5acd3.flac,0,default
+05203be89c,2ddbf,यसको प्रकाशन काठमाडौँमा वार्षिक २०२८ गाइजात्रामा प्रकाशित भएको थियो।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/05/05203be89c.flac,0,default
+d4ed64afbe,11542,यस्तो कामलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d4/d4ed64afbe.flac,0,default
+6c46521b36,14abf,चन्द्रमती सूर्यमती र बागमतीको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6c/6c46521b36.flac,0,default
+1b613ed921,01173,गोबरै गोबरले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1b/1b613ed921.flac,0,default
+521d821e8a,8f426,शमशितोष्ण हावापानी पाइन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/52/521d821e8a.flac,0,default
+f32d95c474,b365e,प्रश्न उठिरहेको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f3/f32d95c474.flac,0,default
+3718e3b25b,fea0e,स्वर फैलन गाह्रो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/37/3718e3b25b.flac,0,default
+15ea8d655c,fc62e,सुम्निमाको सृष्टि भएको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/15/15ea8d655c.flac,0,default
+bcae07971d,79c24,भन्ने जस्तो अन्धविश्वास,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bc/bcae07971d.flac,0,default
+d3d05bed3d,d0756,प्रश्न वा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d3/d3d05bed3d.flac,0,default
+7035bcefc3,5935d,अध्ययन समालोचना उनले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/70/7035bcefc3.flac,0,default
+bcf15ed465,4c228,यिनी सबैको आफ्नो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bc/bcf15ed465.flac,0,default
+ca43ee4c9f,8570d,समर्पित छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ca/ca43ee4c9f.flac,0,default
+9db8de9f14,4170b,डर्बनमा सम्पन्न भएको थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9db8de9f14.flac,0,default
+d2e020bc81,b4e60,एकजना अगुवा सबैभन्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d2/d2e020bc81.flac,0,default
+a2fe81df85,916c6,२०६१ वैशाखदेखि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a2/a2fe81df85.flac,0,default
+6960933119,297d5,ग्रहको सङ्ख्या बढ्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/69/6960933119.flac,0,default
+f8fd062108,1df77,त्यस्तै इतिहासकारहरूले अंशुवर्माको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f8/f8fd062108.flac,0,default
+5a6a190aff,a5514,पुस्ता भएको त्यसको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5a6a190aff.flac,0,default
+a50963c876,bc051,ब्रिटिस कमन वेल्थले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a5/a50963c876.flac,0,default
+d69e024020,43b70,यहाँको अधिकांश जनसङ्ख्या,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d6/d69e024020.flac,0,default
+decc09c2be,e7c22,विचरण विचलनका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/de/decc09c2be.flac,0,default
+cd87c6e8fe,4b59a,पृथ्वीका देवता र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cd/cd87c6e8fe.flac,0,default
+4290e32a8c,b0bba,पेरिस फ्रान्सिसी अर्थतन्त्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/42/4290e32a8c.flac,0,default
+9f3c2d9244,89bd3,एक नयाँ नीति,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9f/9f3c2d9244.flac,0,default
+cade2f0a96,3e371,गरेमा ठिक हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ca/cade2f0a96.flac,0,default
+6d075502a6,ceb25,प्रियका वियोगमा स्त्रीहरूका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6d/6d075502a6.flac,0,default
+9df32ed0e9,47075,आवश्यक लेखहरू यहाँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9df32ed0e9.flac,0,default
+c892bbd9f0,cb74d,हितका लागि उनी,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c8/c892bbd9f0.flac,0,default
+03b2dfa97d,4c228,अनेकौं कारणहरूले गर्दा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/03/03b2dfa97d.flac,0,default
+94eedc9c21,55c0f,उद्धार गरी काठमाडौँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/94/94eedc9c21.flac,0,default
+4b23274d1f,fd362,सस्ता र सामान्य पत्थर,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4b/4b23274d1f.flac,0,default
+5fb2493c6b,23888,म निराश भएँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5f/5fb2493c6b.flac,0,default
+e0c4e70150,581da,पृथ्वीनारायण नगरपालिका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e0/e0c4e70150.flac,0,default
+b62bb8c9af,b0f78,कार्य सुन्दर श्रेष्ठ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b6/b62bb8c9af.flac,0,default
+32bf79511a,d0756,कल्पनाशक्तिको प्रयोगले अप्रत्यक्ष,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/32/32bf79511a.flac,0,default
+1692ce7e03,fc62e,कुनै पनि चक्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/16/1692ce7e03.flac,1,marker
+e4b2266b9a,79c24,जो फर्स्ट फ्लीटका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e4/e4b2266b9a.flac,0,default
+54d71d679d,f4b4a,चित्रकारले कुची रङ्ग,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/54/54d71d679d.flac,0,default
+330a7b1d2e,1a81b,विकिको स्तर राम्रो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/33/330a7b1d2e.flac,0,default
+d3ea5ad45f,b77af,आर्थिक अवस्था,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d3/d3ea5ad45f.flac,0,default
+006a6e8066,ee687,नैबन्धिक रचनाहरू सिर्जिन्छन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/00/006a6e8066.flac,0,default
+85aa2ab5e5,e7c22,कार्य केवल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/85/85aa2ab5e5.flac,1,marker
+006a1abbf3,581da,खेतीहरूको आकार उत्पादन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/00/006a1abbf3.flac,0,default
+f76df0d4e1,b0f78,खेलाडीको रकम निकाल्न,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f7/f76df0d4e1.flac,0,default
+35b97224aa,885af,कि त्यसले यस,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/35/35b97224aa.flac,0,default
+dae9bab6f0,4c228,जब त्यो लेखमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/da/dae9bab6f0.flac,0,default
+aff4652647,bc051,भित्रियो होला त,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/af/aff4652647.flac,0,default
+a8101e5dc7,541e4,हिमपातको प्रारम्भसँगै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a8/a8101e5dc7.flac,0,default
+5eacfb6dc7,2483a,भगतद्वारा लिखित,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5e/5eacfb6dc7.flac,0,default
+5a617a34d2,fea0e,तपाईँंले निकै राम्रा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5a/5a617a34d2.flac,0,default
+73dba0049a,581da,जेराल्ड नेल्सन घोषणा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/73/73dba0049a.flac,0,default
+4e33abe4f5,5f67a,नाम परिवर्तन गर्नुपर्ने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4e/4e33abe4f5.flac,0,default
+f19a071b12,5935d,प्राय गैर अस्ट्रेलियाली,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/f1/f19a071b12.flac,0,default
+81187d43eb,551a5,आगराको जनसङ्ख्याको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/81/81187d43eb.flac,0,default
+b5ea26a709,839e7,काखमा रहेको छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b5/b5ea26a709.flac,0,default
+5cc861799c,b4e60,रङ्गुन पठाई दिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5c/5cc861799c.flac,0,default
+bb7d33e057,237a3,शकुन्तलाको कथा भेटिन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb7d33e057.flac,1,marker
+53d7a0e768,839e7,उखु केरा सुन्तला,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/53/53d7a0e768.flac,1,marker
+582ec2e591,8ef94,फ्रान्सका प्रधान सेनापति,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/58/582ec2e591.flac,0,default
+bfd9ec41ba,f9558,त्यसैले यस मन्दिरलाई,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bf/bfd9ec41ba.flac,0,default
+cc6825bc87,581da,जसमा प्रसिद्ध अप्सरा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/cc/cc6825bc87.flac,0,default
+e0f204bef6,6c16b,अन्धविश्वास छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e0/e0f204bef6.flac,0,default
+eb9a04133d,df933,रहन उनी सफल रहेनन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/eb/eb9a04133d.flac,0,default
+bb0fa1f685,79c24,अरुलाई गरेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bb/bb0fa1f685.flac,0,default
+e6603ef397,41b2c,ग्रहण गर्दैनन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e6/e6603ef397.flac,0,default
+96d85cf3da,f9558,नपुर्‍याई पानी खाएमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/96/96d85cf3da.flac,0,default
+ae60d964d7,4b140,स्वादमा कडा मीठो हुन्छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ae/ae60d964d7.flac,0,default
+b596a1dcf1,8f426,सदाकत आश्रम छाने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b5/b596a1dcf1.flac,0,default
+1d8380afcb,12694,बल संवेगका परिवर्तनको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1d/1d8380afcb.flac,0,default
+c310d9439f,d31e9,मन्त्रालय नामाकरण हुन,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c3/c310d9439f.flac,0,default
+9d34c0b662,1df77,पूर्ण प्रकारले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9d/9d34c0b662.flac,0,default
+902c6523d1,b4e60,यसअघि श्रीमान् राजनीतिमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/90/902c6523d1.flac,0,default
+8af99c2e0e,25ff3,विकास र बसोबास,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/8a/8af99c2e0e.flac,0,default
+c285140e07,2771e,लेखेका थिए,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c2/c285140e07.flac,0,default
+6c129f1397,4b59a,बाक्लो गुरूङ बसोबास,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6c/6c129f1397.flac,0,default
+36e9935a80,39e3b,गर्ने खालका वा प्राकृतिक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/36/36e9935a80.flac,0,default
+472a075c40,c4565,जसमा चार छोरा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/47/472a075c40.flac,0,default
+d9160ae13a,63255,मिटर सम्म पुगेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d9/d9160ae13a.flac,0,default
+4eac043405,df933,कुँवरले गरे,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 3/data/4e/4eac043405.flac,0,default
+b981968b42,39e3b,उनी त्यहाँ स्वतन्त्र,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/b9/b981968b42.flac,0,default
+16cfb8e345,aacd5,लागि सबैभन्दा प्रमुख,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/16/16cfb8e345.flac,0,default
+88e9756460,d8b68,ढोकैमा क्याफे ललितपुरको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/88/88e9756460.flac,0,default
+04f4298de7,57282,पर्याप्त हुने,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/04/04f4298de7.flac,0,default
+e1da71b6d0,02e53,विशाल तथा शक्तिशालि,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 14/data/e1/e1da71b6d0.flac,0,default
+fa84d489c0,e72b0,अध्ययन गर्नुभएको थियो,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 15/data/fa/fa84d489c0.flac,0,default
+abc0d0ff48,43b70,कायम राख्न धेरै,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/ab/abc0d0ff48.flac,0,default
+9ed3ac0ec8,b4e60,नेपालको सन् २००१ को जनगणना अनुसार दुर्गौलीको जनसङ्ख्या १३२९१ छ।,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 8/data/9e/9ed3ac0ec8.flac,0,default
+d78f82ca74,df933,स्वास्थ्यको देखभाल,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/d7/d78f82ca74.flac,0,default
+88fe7e641f,69801,विकास हुन लागेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/88/88fe7e641f.flac,0,default
+663095a358,e82ed,निर्णय लिएको हुँ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/66/663095a358.flac,0,default
+5135e7110c,34766,लाई भन्दछन्,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/51/5135e7110c.flac,0,default
+0670d386aa,0bd28,अभिनय र निर्देशनमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali_0/data/06/0670d386aa.flac,0,default
+ce1f3cecd1,63255,केवल रोग निदान,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/ce/ce1f3cecd1.flac,1,marker
+5000113351,5f67a,अघोषित प्रतिस्पर्धा चलेको,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/50/5000113351.flac,0,default
+dfaec26145,55c0f,तपस्यापछि प्रसन्न भएका,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 13/data/df/dfaec26145.flac,0,default
+5b8be5c64d,e72b0,सोना गुम्बा एउटा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 4/data/5b/5b8be5c64d.flac,0,default
+88387a0e11,c4565,यसका सबैभन्दा खतरनाक,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 7/data/88/88387a0e11.flac,0,default
+a868e019ff,2ee53,उहाँले प्रकाश काफ्ले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/a8/a868e019ff.flac,0,default
+c8f1a187a0,39e3b,यस सम्बन्धमा सर्वप्रथम,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 11/data/c8/c8f1a187a0.flac,0,default
+3b8decc31e,c09aa,आफूहरूसँगै विवाह वन्धनमा,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 2/data/3b/3b8decc31e.flac,0,default
+bde4b7fec4,47075,पण्डित गोपाल पाण्डेले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 10/data/bd/bde4b7fec4.flac,0,default
+7895308aa4,d0756,कार्यदिशा जनमुखी भएकाले,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 6/data/78/7895308aa4.flac,0,default
+1f0b565226,e455a,सडकको व्यवस्था राम्रो छ,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali/data/1f/1f0b565226.flac,0,default
+6e43382a23,a1c52,गाँसिएको पात,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 5/data/6e/6e43382a23.flac,0,default
+aa275e9170,84446,भएका परमाणु परीक्षणबाट,asr_nepali,10gbdata/asr_nepali,10gbdata/asr_nepali 9/data/aa/aa275e9170.flac,0,default
