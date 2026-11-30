@@ -3,3 +3,11 @@ __pycache__/
 .DS_Store
 *.aux
 test_write.txt
+
+# AI/process scaffolding (local only)
+CODEX_INSTRUCTIONS.md
+kanban.md
+.duo/
+.claude/
+*dearclaude*
+*dearcursor*
